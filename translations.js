@@ -1,0 +1,517 @@
+const translations = {
+    en: {
+        nav_about: "About",
+        nav_services: "Services",
+        nav_portfolio: "Portfolio",
+        nav_contact: "Contact",
+        nav_experience: "Experience",
+        nav_education: "Education",
+        
+        hero_line1: "AHMED TOHAMY",
+        hero_line2: "FLUTTER ENGINEER",
+        
+        cta_whatsapp: "WhatsApp Me",
+        
+        about_name: "Ahmed Tohamy",
+        about_subtitle: "Senior Flutter Engineer with 4+ years delivering enterprise cross-platform apps across IoT, commerce, and content platforms.",
+        about_item1: "• Specialized in Flutter, Clean Architecture & BLoC/Cubit",
+        about_item2: "• IoT telemetry & MQTT integrations for sustainability suites",
+        about_item3: "• Marketplace & payment platform engineering (Motobox)",
+        about_item4: "• Arabic-first content apps with RTL & AdMob monetization",
+        about_item5: "• B.Eng. Computer & Communications – Benha University (GPA 3.01)",
+        
+        val_clean_title: "Clean Architecture",
+        val_saas_title: "Realtime & IoT",
+        val_db_title: "Payments & Security",
+        val_sec_title: "Mentorship",
+        val_hybrid_title: "Hybrid Engineering",
+        
+        val_clean_desc: "I follow SOLID principles, feature-driven folder structures, and Clean Architecture in Flutter to build modular, testable apps that survive handoffs and scale from MVP to enterprise.",
+        val_saas_desc: "Architected live MQTT sensor platforms for sustainability IoT suites, streaming building and street telemetry into Flutter dashboards with realtime alerts and historical analytics.",
+        val_db_desc: "Integrated payment SDKs, JWT token rotation, role-based access control, and biometric auth across the Motobox marketplace suite and enterprise project management apps.",
+        val_sec_desc: "Taught 100+ engineers through MCIT's Digital Egypt Cubs program and Resala's Flutter workshops, helping 10+ publish their first apps. Currently advising on senior Flutter hires.",
+        val_hybrid_desc: "Bridging Flutter mobile with React frontends and Laravel backends — partnering with cross-functional teams to keep releases predictable across three Motobox apps and enterprise IoT suites.",
+        
+        download_cv: "Download CV",
+        
+        stack_core: "Core",
+        stack_tech: "Tech Stack",
+        
+        svc_title_my: "My",
+        svc_title_services: "Services",
+        
+        svc_app_title: "Flutter App Engineering",
+        svc_app_desc: "Enterprise cross-platform Flutter apps with Clean Architecture, BLoC/Cubit, and feature-driven folder structures for Android, iOS, Web, and Desktop.",
+        svc_cloud_title: "IoT & Realtime Systems",
+        svc_cloud_desc: "MQTT broker integrations, WebSocket telemetry streaming, and live Flutter dashboards for sustainability, sensor monitoring, and smart infrastructure.",
+        svc_web_title: "Marketplace & Payments",
+        svc_web_desc: "End-to-end Flutter marketplace suites with payment SDK integration, secure JWT auth, role-based access, and multi-store management.",
+        svc_devops_title: "Firebase & Backend Bridge",
+        svc_devops_desc: "Firebase Auth, Firestore, FCM, Storage, and remote config wiring. Plus React & Laravel API integration and cross-team collaboration.",
+        svc_sec_title: "Architecture Reviews",
+        svc_sec_desc: "Auditing brittle Flutter codebases and replacing legacy patterns with modular BLoC/Cubit systems, DI frameworks, and scalable package structures.",
+        svc_ai_title: "Mentorship & Training",
+        svc_ai_desc: "Flutter workshops, curriculum design, and 1:1 mentorship covering architecture, state management, and production-grade app builds.",
+        more_details: "More Details",
+        ide_file_explorer: "WORKSPACE",
+        ide_terminal: "Terminal",
+        ide_device_preview: "Device Preview",
+        ide_toggle_visual: "Visual View",
+        ide_toggle_code: "Code View",
+        
+        svc_app_bullet1: "Android & iOS native performance from a single codebase.",
+        svc_app_bullet2: "Predictable state management using BLoC & Cubit.",
+        svc_app_bullet3: "Structured clean architecture for easy team handoffs.",
+        
+        svc_cloud_bullet1: "Realtime data streams with MQTT and WebSockets.",
+        svc_cloud_bullet2: "Interactive live dashboards and sensor telemetry.",
+        svc_cloud_bullet3: "Optimization for low-bandwidth and offline environments.",
+        
+        svc_web_bullet1: "Secure checkout with Apple Pay, Stripe, and global SDKs.",
+        svc_web_bullet2: "Robust user authentication and JWT token security.",
+        svc_web_bullet3: "Multi-vendor storefront management and order routing.",
+        
+        svc_devops_bullet1: "Firestore database integrations with offline caching.",
+        svc_devops_bullet2: "Instant FCM push notifications to keep users engaged.",
+        svc_devops_bullet3: "Robust bridges to custom Laravel and React backends.",
+        
+        svc_sec_bullet1: "Identifying performance bottlenecks and code refactoring.",
+        svc_sec_bullet2: "Splitting monolithic codebases into reusable packages.",
+        svc_sec_bullet3: "Implementing dependency injection for clean testing.",
+        
+        svc_ai_bullet1: "Tailored team workshops and developer bootcamps.",
+        svc_ai_bullet2: "1-on-1 coaching from junior to senior engineer level.",
+        svc_ai_bullet3: "Best practice curriculum design and code reviews.",
+        
+        stats_title: "Professional",
+        stats_highlight: "Milestones",
+        stat_commits: "Years Shipping",
+        stat_uptime: "Apps Launched",
+        stat_experience: "App Downloads",
+        stat_projects: "Engineers Mentored",
+        stat_enterprise: "Published by Mentees",
+        github_contrib: "GitHub Pipeline Analysis",
+        
+        port_title: "Selected",
+        port_highlight: "Projects",
+        
+        modal_challenge: "The Challenge",
+        modal_solution: "Architecture & Solution",
+        modal_visit: "Visit Live Site",
+        
+        "motobox-manager_challenge": "Creating a unified store control center for restaurant partners to manage real-time orders, menus, payouts, and multi-store states.",
+        "motobox-manager_solution": "Flutter 3.6+ application using Clean Architecture, BLoC/Cubit, Dio REST client with shared interceptors, and Firebase Cloud Messaging for audible order alerts.",
+        
+        "motobox-cust_challenge": "Building a fluid consumer storefront for discovering nearby restaurants, placing orders, managing wallets, and tracking deliveries.",
+        "motobox-cust_solution": "Polished Flutter BLoC client consuming REST APIs, implementing encrypted wallet transactions, and realtime order tracking.",
+        
+        "motobox-dlvry_challenge": "Empowering last-mile delivery riders with background job alerts, live location tracking, and clear payout transactions.",
+        "motobox-dlvry_solution": "Flutter application wired with location streams, background notifications service, orders cubit polling, and transaction ledger.",
+        
+        "negoom_challenge": "Designing an Arabic-first digital novel ecosystem supporting offline reading, personalization, and high-frequency ad monetization.",
+        "negoom_solution": "Flutter reading application with AdMob integration (banner, interstitial, rewarded), Firebase auth/firestore backend, and RTL layout support.",
+        
+        "qurani_challenge": "Building an all-in-one Islamic utility app covering Quran reading, Khatmah planning, Qibla compass, and location-based prayer times.",
+        "qurani_solution": "Cross-platform Flutter application featuring custom Quran rendering, audio playback, AR Qibla compass, and Hijri calendar integration.",
+        
+        "sleep-manager_challenge": "Structuring an open-source sleep logging template allowing developers to inspect clean architecture patterns and extend ML features.",
+        "sleep-manager_solution": "Public Flutter repository using BLoC architecture, MVVM design, Firebase integration templates, and GDPR-aligned data handling.",
+        
+        "cloudmate_challenge": "Ingesting live MQTT telemetry from city infrastructure sensors into real-time responsive analytics dashboards.",
+        "cloudmate_solution": "Flutter industrial IoT workspace with MQTT live streams, historical date-range line charts, and QR-enabled device calibration.",
+        
+        "projectshub_challenge": "Unifying PMO program portfolios, risk registers, and templates under strict PRINCE2 delivery guardrails.",
+        "projectshub_solution": "Flutter 3.8 workspace with BLoC state management, go_router navigation, get_it DI, and client-ready status reporting.",
+        
+        "delta-tables_challenge": "Providing university staff with a lightweight browser PWA console to manage class timetables, task assignments, and shift logs.",
+        "delta-tables_solution": "Responsive Flutter Web application with offline-friendly PWA pinning, scheduling tables, and history logs.",
+        
+        "igotplans_challenge": "Developing event and itinerary planning solutions for merchants and consumers with remote feature flag toggles.",
+        "igotplans_solution": "Production-grade Flutter applications distributed on Apple App Store, with Firebase auth, secure payments, and wallet integration.",
+        
+        proj_default_challenge: "Delivering a high-performance, maintainable Flutter app with clean state management and scalable architecture.",
+        proj_default_solution: "Applied Clean Architecture with BLoC/Cubit, feature-driven folder structure, get_it DI, and Dio networking for predictable, testable releases.",
+        
+        contact_get: "Get in",
+        contact_touch: "touch",
+        contact_subtitle: "To architect your next Flutter release",
+        contact_desc: "Ready to start your project or discuss an architecture review? I respond within one business day.",
+        
+        contact_available_for: "Available For",
+        contact_item1: "Enterprise Flutter App Development",
+        contact_item2: "Clean Architecture & BLoC Consulting",
+        contact_item3: "IoT & MQTT Dashboard Systems",
+        contact_item4: "Payments & Marketplace Engineering",
+        contact_item5: "Flutter Architecture Reviews",
+        contact_item6: "Mentorship & Team Training",
+        contact_item7: "React & Laravel Bridge Support",
+        contact_item8: "Senior Flutter Hire Advising",
+        contact_cta_text: "Open to upper mid/senior Flutter roles, architecture reviews, and selective freelance launches.",
+        contact_cta_btn: "Start Your Project",
+
+        exp_title: "Professional",
+        exp_highlight: "Journey",
+        exp_subtitle: "Leading squads through complex launches, quietly.",
+        exp_desc: "I thrive where reliability, security, and beautiful UX meet. Here's a timeline of platforms I've shipped and teams I've coached.",
+
+        exp_role1_title: "Senior Flutter Developer",
+        exp_role1_comp: "The Art Click · KSA",
+        exp_role1_date: "Sep 2025 – Present",
+        exp_role1_loc: "Mohandessin, Cairo (Full time – On-site)",
+        exp_role1_bullet1: "Own end-to-end delivery of customer and merchant Flutter apps from discovery through release and observability.",
+        exp_role1_bullet2: "Designed modular Clean Architecture with feature packages and BLoC/Cubit for scalable, testable code.",
+        exp_role1_bullet3: "Integrated payments (SDK/REST), secure auth (JWT with rotation), and role-based feature flags via remote config.",
+
+        exp_role7_title: "Technical Consultant",
+        exp_role7_comp: "Esca Food · Turkey",
+        exp_role7_date: "Jan 2025 – Feb 2026",
+        exp_role7_loc: "Turkey (Part time – Remote)",
+        exp_role7_bullet1: "Supervised and managed the technical implementation of software systems contracted with external software agencies.",
+        exp_role7_bullet2: "Acted as the owner's representative, providing technical oversight, code audits, and architectural alignment.",
+        exp_role7_bullet3: "Ensured delivery quality, verified system design, and streamlined communication between the business owner and the development agency.",
+
+        exp_role2_title: "Senior Flutter Developer",
+        exp_role2_comp: "Digital Innovation Centre (DIC)",
+        exp_role2_date: "Nov 2024 – Sep 2025",
+        exp_role2_loc: "UK / CZ (Full time – Remote)",
+        exp_role2_bullet1: "Led enterprise Flutter apps for sustainability and digitalization programs across EMEA.",
+        exp_role2_bullet2: "Architected cross-platform systems marrying IoT sensors, analytics, and cloud infrastructure.",
+        exp_role2_bullet3: "Partnered with international research teams to move experiments into production.",
+
+        exp_role3_title: "Flutter Developer",
+        exp_role3_comp: "Extend IT Solutions",
+        exp_role3_date: "Jul 2024 – Jan 2025",
+        exp_role3_loc: "Aleppo, Syria (Full time – Remote)",
+        exp_role3_bullet1: "Built restaurant management suites with Flutter, Dio, and BLoC plus secure REST APIs.",
+        exp_role3_bullet2: "Implemented real-time sync and authentication across mobile platforms.",
+        exp_role3_bullet3: "Optimized rendering and state performance, reducing render times by 40%.",
+
+        exp_role4_title: "Programming Instructor",
+        exp_role4_comp: "MCIT · Digital Egypt Cubs Initiative",
+        exp_role4_date: "Dec 2023 – Oct 2024",
+        exp_role4_loc: "Nasr City, Cairo (Part time – On-site)",
+        exp_role4_bullet1: "Taught 100+ participants programming fundamentals, algorithms, and data structures.",
+        exp_role4_bullet2: "Developed curricula spanning OOP, mobile fundamentals, and project-based learning.",
+        exp_role4_bullet3: "Mentored student teams, achieving ~85% project completion with positive feedback.",
+
+        exp_role5_title: "Software Engineer",
+        exp_role5_comp: "Smart Code – Administrative Solutions",
+        exp_role5_date: "May 2022 – Aug 2023",
+        exp_role5_loc: "Shoubra, Cairo (Full time – On-site)",
+        exp_role5_bullet1: "Improved enterprise apps using .NET, C#, SQL while reducing system latency by 35%.",
+        exp_role5_bullet2: "Introduced automated testing, boosting coverage by 40% and lowering bug reports by 25%.",
+        exp_role5_bullet3: "Delivered features that increased user satisfaction by ~30%.",
+
+        exp_role6_title: "Manual QA Tester (MIUI/HyperOS)",
+        exp_role6_comp: "Xiaomi Egypt",
+        exp_role6_date: "May 2019 – Apr 2022",
+        exp_role6_loc: "Downtown, Cairo (Full time – On-site)",
+        exp_role6_bullet1: "Executed QA cycles for MIUI/HyperOS OTA builds across devices, validating installs, rollbacks, and system flows.",
+        exp_role6_bullet2: "Captured and triaged defects with adb logcat + bugreports, coordinating with firmware teams for fixes.",
+
+        edu_title: "Academic",
+        edu_highlight: "Credentials",
+        edu_subtitle: "Degrees, trajectories, and continuous traineeships.",
+
+        edu_item1_inst: "Benha University – Shoubra Faculty of Engineering",
+        edu_item1_cred: "B.Eng. Computer & Communications",
+        edu_item1_date: "Sep 2020 – Jun 2025",
+        edu_item1_loc: "Shoubra, Cairo",
+        edu_item1_bullet1: "CGPA 3.01",
+        edu_item1_bullet2: "Graduation project: Flutter + ESP32 mobile-IoT system (Excellent rating).",
+
+        edu_item2_inst: "Digital Egypt Pioneers Initiative (DEPI)",
+        edu_item2_cred: "Mobile Apps Development Trainee",
+        edu_item2_date: "May 2024 – Oct 2024",
+        edu_item2_loc: "Nasr City, Cairo",
+        edu_item2_bullet1: "Built Kotlin, Java, and Flutter apps focused on performance.",
+        edu_item2_bullet2: "Implemented BLoC-based state flows for resilient UI.",
+
+        edu_item3_inst: "Benha Traineeship",
+        edu_item3_cred: "React and Laravel Full Stack Development",
+        edu_item3_date: "Feb 2023 – May 2023",
+        edu_item3_loc: "Benha",
+        edu_item3_bullet1: "Built full-stack modules with React frontends and Laravel 10 APIs, wiring JWT auth.",
+        edu_item3_bullet2: "Hands-on training in REST design, Eloquent ORM, and deployment pipelines.",
+
+        vol_section_title: "Volunteering & Community",
+        vol_org1: "Resala Charity Organization",
+        vol_org1_role: "Flutter Development Instructor",
+        vol_org1_date: "Jan 2024",
+        vol_org1_loc: "Dokki Branch, Cairo",
+        vol_org1_bullet1: "Delivered weekly advanced Flutter workshops for 30+ participants covering architecture and REST.",
+        vol_org1_bullet2: "Authored curriculum and hands-on exercises for production-grade app builds.",
+        vol_org1_bullet3: "Mentored 15+ learners, enabling 10 published apps.",
+
+        svc_backend: "Flutter Engineering",
+        svc_frontend: "IoT & Realtime",
+        svc_mobile: "Marketplace Apps",
+        svc_security: "Architecture Reviews",
+        svc_ai_sol: "Firebase & Backend",
+        svc_consulting: "Mentorship",
+        
+        footer_phone: "Phone",
+        footer_email: "Email Address",
+        footer_addr: "Location",
+        footer_copy: "All Rights Reserved. Developed and Designed by Ahmed Tohamy"
+    },
+    
+    ar: {
+        nav_about: "من أنا",
+        nav_services: "خدماتي",
+        nav_portfolio: "مشاريعي",
+        nav_contact: "تواصل معي",
+        nav_experience: "الخبرة المهنية",
+        nav_education: "التعليم",
+        
+        hero_line1: "أحمد تهامي",
+        hero_line2: "مهندس Flutter",
+        
+        cta_whatsapp: "واتساب",
+        
+        about_name: "أحمد تهامي",
+        about_subtitle: "مهندس Flutter أول بخبرة 4+ سنوات في بناء تطبيقات مؤسسية متعددة المنصات في مجالات إنترنت الأشياء والتجارة والمحتوى.",
+        about_item1: "• تخصصي في Flutter والـ Clean Architecture وBLoC/Cubit",
+        about_item2: "• تكامل بيانات IoT والـ MQTT لأنظمة الاستدامة",
+        about_item3: "• هندسة منصات التجارة والدفع (Motobox)",
+        about_item4: "• تطبيقات عربية مع دعم RTL وتحقيق الدخل عبر AdMob",
+        about_item5: "• بكالوريوس حاسبات واتصالات – جامعة بنها (GPA 3.01)",
+        
+        val_clean_title: "معمارية نظيفة",
+        val_saas_title: "أنظمة IoT اللحظية",
+        val_db_title: "المدفوعات والأمان",
+        val_sec_title: "الإرشاد والتدريب",
+        val_hybrid_title: "هندسة هجينة",
+        
+        val_clean_desc: "أتبع مبادئ SOLID وهيكل المجلدات المدفوع بالميزات والـ Clean Architecture في Flutter لبناء تطبيقات معيارية وقابلة للاختبار.",
+        val_saas_desc: "بنيت منصات استشعار MQTT مباشرة لمنصات استدامة IoT، مع بث بيانات الاستشعار في لوحات تحكم Flutter في الوقت الفعلي.",
+        val_db_desc: "دمجت SDKs الدفع ودوران JWT والتحكم في الوصول حسب الدور والمصادقة البيومترية عبر منظومة Motobox.",
+        val_sec_desc: "درّبت 100+ مهندس عبر برنامج أشبال مصر الرقمية وورش Resala لـFlutter، وساعدت 10+ على نشر تطبيقاتهم الأولى.",
+        val_hybrid_desc: "ربط Flutter mobile مع واجهات React الأمامية وـ APIs لـLaravel — شراكة مع فرق متعددة للحفاظ على إصدارات Flutter قابلة للتنبؤ.",
+        
+        download_cv: "تحميل السيرة الذاتية",
+        
+        stack_core: "أدوات",
+        stack_tech: "شغلي",
+        
+        svc_title_my: "خدماتي",
+        svc_title_services: "",
+        
+        svc_app_title: "هندسة تطبيقات Flutter",
+        svc_app_desc: "تطبيقات Flutter مؤسسية متعددة المنصات بمعمارية نظيفة وBLoC/Cubit لـAndroid وiOS والويب وسطح المكتب.",
+        svc_cloud_title: "IoT والأنظمة اللحظية",
+        svc_cloud_desc: "تكاملات وسيط MQTT وبث بيانات WebSocket ولوحات Flutter مباشرة لمراقبة الاستدامة والاستشعار والبنية التحتية الذكية.",
+        svc_web_title: "منصات السوق والمدفوعات",
+        svc_web_desc: "منصات Flutter سوق شاملة مع تكامل SDK المدفوعات والمصادقة الآمنة JWT والتحكم في الوصول حسب الدور.",
+        svc_devops_title: "Firebase والجسر الخلفي",
+        svc_devops_desc: "Firebase Auth وFirestore وFCM والتخزين وتوصيل التهيئة البعيدة، إضافة إلى تكامل React وLaravel API.",
+        svc_sec_title: "مراجعات المعمارية",
+        svc_sec_desc: "مراجعة قواعد كود Flutter الهشة واستبدال الأنماط القديمة بأنظمة BLoC/Cubit معيارية وأطر DI.",
+        svc_ai_title: "الإرشاد والتدريب",
+        svc_ai_desc: "ورش Flutter وتصميم المناهج والإرشاد الفردي لتغطية المعمارية وإدارة الحالة وبناء التطبيقات.",
+        more_details: "تفاصيل أكثر",
+        ide_file_explorer: "مساحة العمل",
+        ide_terminal: "الطرفية",
+        ide_device_preview: "معاينة الجهاز",
+        ide_toggle_visual: "العرض المرئي",
+        ide_toggle_code: "عرض الكود",
+        
+        svc_app_bullet1: "أداء أصلي لـ Android و iOS من قاعدة كود واحدة.",
+        svc_app_bullet2: "إدارة حالة متوقعة وسلسة باستخدام BLoC و Cubit.",
+        svc_app_bullet3: "بنية نظيفة مهيكلة لسهولة تسليم المشاريع للفرق.",
+        
+        svc_cloud_bullet1: "تدفقات بيانات في الوقت الفعلي باستخدام MQTT و WebSockets.",
+        svc_cloud_bullet2: "لوحات تحكم تفاعلية مباشرة ومقاييس استشعار ذكية.",
+        svc_cloud_bullet3: "تحسين الأداء للبيئات ذات النطاق الترددي المنخفض.",
+        
+        svc_web_bullet1: "دفع آمن مع Apple Pay و Stripe و SDKs العالمية.",
+        svc_web_bullet2: "مصادقة مستخدم قوية وحماية ممتدة مع توكن JWT.",
+        svc_web_bullet3: "إدارة المتاجر متعددة البائعين وتوجيه الطلبات.",
+        
+        svc_devops_bullet1: "تكاملات قاعدة بيانات Firestore مع حفظ مؤقت للبيانات.",
+        svc_devops_bullet2: "إشعارات FCM فورية للحفاظ على تفاعل المستخدمين.",
+        svc_devops_bullet3: "جسور برمجية متينة إلى واجهات Laravel و React الخلفية.",
+        
+        svc_sec_bullet1: "تحديد اختناقات الأداء وإعادة هيكلة الكود لتحسين سرعته.",
+        svc_sec_bullet2: "تقسيم القواعد البرمجية الضخمة لحزم معيارية قابلة لإعادة الاستخدام.",
+        svc_sec_bullet3: "تطبيق حقن التبعيات (DI) لكتابة اختبارات نظيفة وموثوقة.",
+        
+        svc_ai_bullet1: "ورش عمل مخصصة لفرق التطوير ومعسكرات تدريبية.",
+        svc_ai_bullet2: "توجيه فردي (1:1) من المستوى المبتدئ إلى الاحترافي.",
+        svc_ai_bullet3: "تصميم مناهج تدريبية ومراجعات جودة الكود.",
+        
+        stats_title: "معالم",
+        stats_highlight: "مهنية",
+        stat_commits: "سنوات الشحن",
+        stat_uptime: "تطبيقات مطلقة",
+        stat_experience: "تنزيلات التطبيق",
+        stat_projects: "مهندسون تم إرشادهم",
+        stat_enterprise: "تم نشرها بواسطة المتدربين",
+        github_contrib: "تحليل مسار GitHub",
+        
+        port_title: "مشاريع",
+        port_highlight: "مختارة",
+        
+        modal_challenge: "التحدي",
+        modal_solution: "المعمارية والحل",
+        modal_visit: "زيارة الموقع",
+        
+        "motobox-manager_challenge": "بناء مركز تحكم Flutter موحد متعدد المتاجر لشركاء مطاعم Motobox لإدارة الطلبات والمنيو والمدفوعات.",
+        "motobox-manager_solution": "تطبيق Flutter 3.6+ مع معمارية Clean Architecture وBLoC/Cubit وDio مع اعتراض المعاملات، وتنبيهات صوتية فورية للطلبات عبر FCM.",
+        
+        "motobox-cust_challenge": "بناء واجهة مستخدم سلسة لاكتشاف المطاعم وشراء الطعام وإدارة المحفظة وتسجيل الدخول عبر الهاتف.",
+        "motobox-cust_solution": "تطبيق Flutter BLoC متكامل يستهلك REST APIs، ويوفر محفظة مالية مشفرة، وتتبع مباشر للطلبات مع تنبيهات فورية.",
+        
+        "motobox-dlvry_challenge": "تمكين مناديب التوصيل من تلقي الطلبات في الخلفية ومشاركة الموقع الجغرافي المباشر وإدارة المحاسبة المالية.",
+        "motobox-dlvry_solution": "تطبيق Flutter مدمج مع بث إحداثيات الموقع وتنبيهات الخلفية وإدارة الحالة BLoC وسجل العمليات المالية للمناديب.",
+        
+        "negoom_challenge": "تصميم منصة روايات عربية متكاملة تدعم القراءة بدون اتصال بالإنترنت، التخصيص، وتحقيق الأرباح عبر AdMob.",
+        "negoom_solution": "تطبيق قراءة Flutter مع دمج إعلانات AdMob المتنوعة وقاعدة بيانات Firebase ودعم كامل للغات من اليمين إلى اليسار (RTL).",
+        
+        "qurani_challenge": "بناء تطبيق إسلامي شامل يغطي قراءة القرآن الكريم، ختمات القراءة، بوصلة القبلة، ومواقيت الصلاة حسب الموقع.",
+        "qurani_solution": "تطبيق Flutter متعدد المنصات يدعم تلاوة وتصفح المصحف، بوصلة القبلة بالواقع المعزز (AR)، وحساب مواقيت الصلاة.",
+        
+        "sleep-manager_challenge": "هيكلة كود مصدري مفتوح لتتبع النوم يتيح للمطورين دراسة أنماط المعمارية النظيفة ودمج نماذج الذكاء الاصطناعي.",
+        "sleep-manager_solution": "مستودع كود Flutter عام يستخدم معمارية BLoC ونموذج MVVM مع واجهات Firebase وإدارة بيانات متوافقة مع GDPR.",
+        
+        "cloudmate_challenge": "استقبل بيانات الاستشعار الفورية عبر بروتوكول MQTT من البنية التحتية للمدن وبثها في لوحات تحكم تفاعلية مخصصة.",
+        "cloudmate_solution": "تطبيق Flutter صناعي يدعم اتصالات MQTT الحية، تحليلات الرسوم البيانية التاريخية، ومسح QR لمعايرة المستشعرات.",
+        
+        "projectshub_challenge": "توحيد محافظ المشاريع، سجل المخاطر، والقوالب التنظيمية تحت ضوابط تسليم منهجية PRINCE2.",
+        "projectshub_solution": "بيئة عمل Flutter 3.8 متكاملة تعتمد على BLoC لإدارة الحالة، ونظام go_router للتنقل، وتقارير جاهزة للمستفيدين.",
+        
+        "delta-tables_challenge": "توفير لوحة تحكم ويب خفيفة لموظفي الجامعة لإدارة جداول المحاضرات، المهام اليومية، وسجلات الحضور.",
+        "delta-tables_solution": "تطبيق Flutter Web مستجيب يدعم التثبيت كـ PWA مع جداول تخطيط مرنة وسجل كامل للعمليات.",
+        
+        "igotplans_challenge": "تطوير حلول لتخطيط وإدارة فعاليات وسياحة الأفراد والشركات مع توفير تحكم ديناميكي بالميزات المتاحة.",
+        "igotplans_solution": "سلسلة تطبيقات Flutter منشورة على متجر تطبيقات آبل وتدعم الدفع الإلكتروني والمحفظة الرقمية وحقن الميزات عن بعد." ",
+        
+        proj_default_challenge: "تقديم تطبيق Flutter عالي الأداء وقابل للصيانة بإدارة حالة نظيفة ومعمارية قابلة للتوسع.",
+        proj_default_solution: "تطبيق Clean Architecture مع BLoC/Cubit وهيكل المجلدات المدفوع بالميزات وget_it DI وDio.",
+        
+        contact_get: "تواصل",
+        contact_touch: "معي",
+        contact_subtitle: "لبناء إصدارك القادم من Flutter",
+        contact_desc: "مستعد لبدء مشروعك أو مناقشة مراجعة المعمارية؟ أرد خلال يوم عمل واحد.",
+        
+        contact_available_for: "متاح لـ",
+        contact_item1: "تطوير تطبيقات Flutter للمؤسسات",
+        contact_item2: "استشارات Clean Architecture و BLoC",
+        contact_item3: "لوحات تحكم وأنظمة إنترنت الأشياء (IoT & MQTT)",
+        contact_item4: "هندسة منصات الدفع والأسواق الإلكترونية",
+        contact_item5: "مراجعة وهيكلة معمارية تطبيقات Flutter",
+        contact_item6: "الإرشاد المهني وتدريب الفرق البرمجية",
+        contact_item7: "دعم الربط بين واجهات React وخلفية Laravel",
+        contact_item8: "تقديم الاستشارات لتوظيف مهندسي Flutter أولين",
+        contact_cta_text: "متاح لأدوار مطور Flutter أول، مراجعات المعمارية، وإطلاق المشاريع المستقلة.",
+        contact_cta_btn: "ابدأ مشروعك",
+
+        exp_title: "المسيرة",
+        exp_highlight: "المهنية",
+        exp_subtitle: "قيادة وتطوير المنصات الرقمية بحلول معمارية مبتكرة وهادئة.",
+        exp_desc: "أبرز المحطات والمنصات التي قمت بتطويرها وشحنها، والفرق البرمجية التي شاركت في إرشادها وتوجيهها.",
+
+        exp_role1_title: "مطور Flutter أول",
+        exp_role1_comp: "ذا آرت كليك · السعودية",
+        exp_role1_date: "سبتمبر 2025 – الحالي",
+        exp_role1_loc: "المهندسين، القاهرة (دوام كامل – من الموقع)",
+        exp_role1_bullet1: "إدارة تسليم تطبيقات Flutter للعملاء والتجار بالكامل من مرحلة الاكتشاف إلى الإطلاق والمراقبة.",
+        exp_role1_bullet2: "تصميم معمارية Clean Architecture معيارية مع حزم الميزات وBLoC/Cubit لكود قابل للتوسع والاختبار.",
+        exp_role1_bullet3: "دمج بوابات الدفع (SDK/REST)، والمصادقة الآمنة (JWT مع دوران الرموز)، وتفعيل ميزات التعديل عن بعد.",
+
+        exp_role7_title: "مستشار تقني",
+        exp_role7_comp: "إسكا فود · تركيا",
+        exp_role7_date: "يناير 2025 – فبراير 2026",
+        exp_role7_loc: "تركيا (دوام جزئي – عن بعد)",
+        exp_role7_bullet1: "الإشراف على الجوانب التقنية وتطوير الأنظمة البرمجية المتعاقد عليها مع شركات تنفيذ خارجية وإدارتها.",
+        exp_role7_bullet2: "تمثيل صاحب العمل وتقديم التوجيه الفني، ومراجعة الأكواد البرمجية وضمان اتساق البنية التحتية البرمجية.",
+        exp_role7_bullet3: "ضمان جودة التسليم، والتحقق من تصميم الأنظمة وتسهيل التواصل الفني بين صاحب العمل والشركة المنفذة.",
+
+        exp_role2_title: "مطور Flutter أول",
+        exp_role2_comp: "مركز الابتكار الرقمي (DIC)",
+        exp_role2_date: "نوفمبر 2024 – سبتمبر 2025",
+        exp_role2_loc: "المملكة المتحدة / التشيك (دوام كامل – عن بعد)",
+        exp_role2_bullet1: "قيادة تطبيقات Flutter للمؤسسات في برامج الاستدامة والتحول الرقمي عبر منطقة أوروبا والشرق الأوسط وأفريقيا.",
+        exp_role2_bullet2: "هندسة أنظمة متعددة المنصات تربط مستشعرات إنترنت الأشياء والتحليلات بالبنية التحتية السحابية.",
+        exp_role2_bullet3: "التعاون مع فرق البحث الدولية لنقل التجارب والبحوث إلى مرحلة الإنتاج الفعلي.",
+
+        exp_role3_title: "مطور Flutter",
+        exp_role3_comp: "إكستند لحلول تكنولوجيا المعلومات",
+        exp_role3_date: "يوليو 2024 – يناير 2025",
+        exp_role3_loc: "حلب، سوريا (دوام كامل – عن بعد)",
+        exp_role3_bullet1: "بناء برمجيات إدارة المطاعم باستخدام Flutter وDio وBLoC بالإضافة إلى واجهات برمجية آمنة (REST APIs).",
+        exp_role3_bullet2: "تنفيذ المزامنة اللحظية والمصادقة الآمنة عبر منصات الهواتف المحمولة المختلفة.",
+        exp_role3_bullet3: "تحسين أداء الواجهات وسرعة إدارة الحالة، مما قلل أوقات المعالجة بنسبة 40%.",
+
+        exp_role4_title: "مدرب برمجة",
+        exp_role4_comp: "وزارة الاتصالات وتكنولوجيا المعلومات · مبادرة أشبال مصر الرقمية",
+        exp_role4_date: "ديسمبر 2023 – أكتوبر 2024",
+        exp_role4_loc: "مدينة نصر، القاهرة (دوام جزئي – من الموقع)",
+        exp_role4_bullet1: "تعليم أساسيات البرمجة، الخوارزميات، وهياكل البيانات لأكثر من 100 مشارك.",
+        exp_role4_bullet2: "تطوير مناهج دراسية تشمل OOP، أساسيات برمجيات الموبايل، والتعلم القائم على المشاريع.",
+        exp_role4_bullet3: "إرشاد وتوجيه الفرق الطلابية، وتحقيق نسبة إكمال للمشاريع بلغت 85% مع تقييمات إيجابية.",
+
+        exp_role5_title: "مهندس برمجيات",
+        exp_role5_comp: "سمارت كود – للحلول الإدارية والأنظمة",
+        exp_role5_date: "مايو 2022 – أغسطس 2023",
+        exp_role5_loc: "شبرا، القاهرة (دوام كامل – من الموقع)",
+        exp_role5_bullet1: "تحسين أداء تطبيقات الشركات باستخدام .NET وC# وSQL مع تقليل زمن استجابة النظام بنسبة 35%.",
+        exp_role5_bullet2: "تقديم الاختبارات المؤتمتة (Automated Testing)، مما رفع التغطية بنسبة 40% وقلل تقارير الأخطاء بنسبة 25%.",
+        exp_role5_bullet3: "تقديم ميزات جديدة أدت إلى زيادة رضا المستخدمين بنسبة تقارب 30%.",
+
+        exp_role6_title: "فاحص جودة يدوي (MIUI/HyperOS)",
+        exp_role6_comp: "شاومي مصر",
+        exp_role6_date: "مايو 2019 – أبريل 2022",
+        exp_role6_loc: "وسط البلد، القاهرة (دوام كامل – من الموقع)",
+        exp_role6_bullet1: "تنفيذ دورات اختبار الجودة لتحديثات نظام MIUI/HyperOS الهوائية، والتحقق من التثبيت والتراجع وتدفق النظام.",
+        exp_role6_bullet2: "رصد وتصنيف العيوب البرمجية باستخدام adb logcat + bugreports، والتنسيق مع فرق الفيرموير لحلها.",
+
+        edu_title: "المؤهلات",
+        edu_highlight: "الأكاديمية",
+        edu_subtitle: "الدرجات الجامعية، المسارات التدريبية، والتعلم المستمر.",
+
+        edu_item1_inst: "جامعة بنها – كلية الهندسة بشبرا",
+        edu_item1_cred: "بكالوريوس هندسة الحاسبات والاتصالات",
+        edu_item1_date: "سبتمبر 2020 – يونيو 2025",
+        edu_item1_loc: "شبرا، القاهرة",
+        edu_item1_bullet1: "المعدل التراكمي: 3.01",
+        edu_item1_bullet2: "مشروع التخرج: نظام إنترنت الأشياء والتحكم عبر الموبايل باستخدام Flutter وESP32 (تقدير ممتاز).",
+
+        edu_item2_inst: "مبادرة رواد مصر الرقمية (DEPI)",
+        edu_item2_cred: "متدرب في تطوير تطبيقات الهواتف المحمولة",
+        edu_item2_date: "مايو 2024 – أكتوبر 2024",
+        edu_item2_loc: "مدينة نصر، القاهرة",
+        edu_item2_bullet1: "بناء تطبيقات Kotlin وJava وFlutter تركز على الأداء العالي.",
+        edu_item2_bullet2: "تنفيذ إدارة الحالة BLoC لبناء واجهات مستخدم مرنة وقوية.",
+
+        edu_item3_inst: "تدريب بنها",
+        edu_item3_cred: "تطوير الويب المتكامل باستخدام React وLaravel",
+        edu_item3_date: "فبراير 2023 – مايو 2023",
+        edu_item3_loc: "بنها",
+        edu_item3_bullet1: "بناء وحدات برمجية كاملة بواجهات React وخلفية Laravel 10 APIs مع نظام JWT.",
+        edu_item3_bullet2: "تدريب عملي على تصميم REST APIs، وـ Eloquent ORM، وخطوط النشر.",
+
+        vol_section_title: "العمل التطوعي والمجتمعي",
+        vol_org1: "جمعية رسالة للأعمال الخيرية",
+        vol_org1_role: "مدرب تطوير Flutter",
+        vol_org1_date: "يناير 2024",
+        vol_org1_loc: "فرع الدقي، القاهرة",
+        vol_org1_bullet1: "تقديم ورش عمل Flutter متقدمة أسبوعياً لأكثر من 30 مشاركاً.",
+        vol_org1_bullet2: "إعداد المناهج والتمارين لبناء تطبيقات جاهزة للإنتاج الفعلي.",
+        vol_org1_bullet3: "إرشاد وتوجيه أكثر من 15 متدرباً، مما أدى لنشر 10 تطبيقات على المتجر.",
+
+        svc_backend: "هندسة Flutter",
+        svc_frontend: "IoT واللحظي",
+        svc_mobile: "تطبيقات السوق",
+        svc_security: "مراجعات المعمارية",
+        svc_ai_sol: "Firebase والخلفية",
+        svc_consulting: "إرشاد وتدريب",
+        
+        footer_phone: "الهاتف",
+        footer_email: "البريد الإلكتروني",
+        footer_addr: "الموقع",
+        footer_copy: "جميع الحقوق محفوظة. تصميم وتطوير أحمد تهامي"
+    }
+};
+
+window.translations = translations;
