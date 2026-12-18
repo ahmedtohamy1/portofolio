@@ -1,1615 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Tohamy - Senior Software Engineer | Enterprise Mobile & IoT Specialist</title>
-
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Senior Flutter Engineer with 4+ years of experience building enterprise cross-platform apps. Specializing in Clean Architecture, BLoC, IoT telemetry, payments, and scalable mobile solutions. Based in Cairo, Egypt.">
-    <meta name="keywords" content="Flutter Developer, Senior Flutter Engineer, Mobile Apps, Clean Architecture, BLoC, IoT, Firebase, Dart, Android, iOS, Cairo, Egypt, Flutter Expert">
-    <meta name="author" content="Ahmed Tohamy Elsayed">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="googlebot" content="index, follow">
-    <meta name="language" content="English">
-    <meta name="revisit-after" content="7 days">
-    <link rel="canonical" href="https://ahmedtohamy.is-a.dev/">
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ahmedtohamy.is-a.dev/">
-    <meta property="og:site_name" content="Ahmed Tohamy - Flutter Engineer">
-    <meta property="og:title" content="Ahmed Tohamy - Senior Flutter Engineer">
-    <meta property="og:description" content="Enterprise Flutter lead blending IoT telemetry, commerce, and content-rich products into calm, high-trust journeys.">
-    <meta property="og:image" content="https://ahmedtohamy.is-a.dev/headerAT.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Ahmed Tohamy - Senior Flutter Engineer Portfolio">
-    <meta property="og:locale" content="en_US">
-
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://ahmedtohamy.is-a.dev/">
-    <meta name="twitter:title" content="Ahmed Tohamy - Senior Flutter Engineer">
-    <meta name="twitter:description" content="Enterprise Flutter lead blending IoT telemetry, commerce, and content-rich products into calm, high-trust journeys.">
-    <meta name="twitter:image" content="https://ahmedtohamy.is-a.dev/headerAT.png">
-    <meta name="twitter:image:alt" content="Ahmed Tohamy - Senior Flutter Engineer">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="manifest" href="site.webmanifest">
-
-    <!-- Preconnect for Performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-
-    <!-- Structured Data (JSON-LD) -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Ahmed Tohamy Elsayed",
-        "alternateName": "Ahmed Tohamy",
-        "url": "https://ahmedtohamy.is-a.dev",
-        "image": "https://ahmedtohamy.is-a.dev/headerAT.png",
-        "sameAs": [
-            "https://linkedin.com/in/1ahmedtohamy",
-            "https://github.com/ahmedtohamy1",
-            "https://bio.ahmedtohamy.is-a.dev"
-        ],
-        "jobTitle": "Senior Flutter Engineer",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Cairo",
-            "addressCountry": "Egypt"
-        },
-        "email": "mailto:1ahmed.tohamy@gmail.com",
-        "telephone": "+20-109-348-0689",
-        "knowsAbout": [
-            "Flutter", "Dart", "Clean Architecture", "BLoC", "Cubit",
-            "Firebase", "IoT", "MQTT", "REST APIs", "Mobile Development",
-            "Android", "iOS", "React", "Laravel"
-        ]
-    }
-    </script>
-
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Oswald:wght@500;700&family=Roboto:wght@300;400&family=Great+Vibes&family=Cairo:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-    
-    <!-- Consolidated Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.6">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="utf-8">
+<script>
+// first visit from an Arabic browser lands on the Arabic site; choosing a language with the switch is remembered
+(function(){try{var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+if(!localStorage.getItem('lang')&&/^ar/i.test(l[0]||'')&&!/[?&]lang=en/.test(location.search))location.replace('ar.html'+location.hash)}catch(e){}})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Tohamy — Senior Flutter Developer</title>
+<meta name="description" content="Ahmed Tohamy Elsayed, Software Engineer and Flutter Developer in Cairo. Cross-platform apps, IoT, fintech and enterprise systems.">
+<link rel="alternate" hreflang="ar" href="ar.html">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=109">
+<link rel="stylesheet" href="gallery.css?v=4">
+<link rel="stylesheet" href="cover.css?v=4">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
 </head>
 <body>
 
-    <!-- Premium Preloader -->
-    <div id="preloader">
-        <div class="loader-content">
-            <div class="loader-visual">
-                <svg viewBox="0 0 100 100" class="nexus-svg">
-                    <circle cx="50" cy="50" r="45" class="ring-bg"></circle>
-                    <circle cx="50" cy="50" r="45" class="ring-progress"></circle>
-                    <circle cx="50" cy="50" r="35" class="ring-inner"></circle>
-                </svg>
-                <div class="loader-logo-new">A<span>T</span></div>
-            </div>
-            
-            <div class="loader-info">
-                <div class="loader-brand">AHMED <span>TOHAMY</span></div>
-                <div class="loader-percent">0%</div>
-                <div class="loader-status-container">
-                    <div class="loader-status">Initializing Flutter Engine...</div>
-                    <div class="status-bar"></div>
-                </div>
-            </div>
-        </div>
-        <div class="scanline"></div>
+<div class="loader" aria-hidden="true"><span><span id="count">0</span>%</span><b data-lockup>TOHAMY</b></div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Ahmed Tohamy"><span data-lockup>TOHAMY</span><i>.</i></a>
+  <span class="clock">● CAIRO <b id="time">--:--</b></span>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#work">Work</a>
+    <a href="#contact" class="pill">Say hi <i>→</i></a>
+    <a href="ar.html" class="lang" hreflang="ar" lang="ar" data-lang="ar">عربي</a>
+  </nav>
+</header>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<main id="top">
+
+<section class="hero" data-theme="black">
+  <canvas class="liquid" aria-hidden="true"></canvas>
+  <h1><span class="sr">Ahmed Tohamy Elsayed, Senior Flutter Developer</span><span class="chrome-word" data-weight="800" data-signed aria-hidden="true">TOHAMY</span></h1>
+  <p class="lead">Apps people keep.<br>Code teams trust.</p>
+  <a class="start" href="#contact">Start a project <i>→</i></a>
+  <div class="hero-foot"><p>Senior Flutter developer<br>Customer, merchant and IoT apps</p><p>Scroll</p><p>Cairo, Egypt<br>From idea to store</p></div>
+</section>
+
+<section class="manifesto" id="about" data-theme="black">
+  <div class="pin">
+    <canvas id="blow" aria-hidden="true"></canvas>
+    <div class="label">About</div>
+    <p data-words>An app is not a screen. An app is a *habit. Something that opens fast, works on a weak network, keeps money safe and still makes sense at *midnight. I have spent four years building exactly *that.</p>
+  </div>
+</section>
+
+<section class="services" data-theme="paper">
+  <div class="pin">
+    <canvas id="morph" aria-hidden="true"></canvas>
+    <header><h2>What I do</h2><p>One developer for the whole product. Scroll, drag, or pick one.</p></header>
+    <div class="svcs">
+        <article class="svc">
+          <span>01 / 10</span><h3>Mobile apps</h3><p>Customer, merchant and driver apps for iOS and Android, from the first screen to the stores.</p>
+          <ul><li>Flutter</li><li>Dart</li><li>Kotlin</li><li>BLoC</li><li>Riverpod</li></ul>
+          <strong>Motobox, Qurani and IGotPlans are live on the stores.</strong>
+        </article>
+        <article class="svc">
+          <span>02 / 10</span><h3>Real-time systems</h3><p>Orders, drivers and dashboards that update the moment something changes.</p>
+          <ul><li>WebSockets</li><li>Background isolates</li><li>Push</li></ul>
+          <strong>Live driver location in Motobox.</strong>
+        </article>
+        <article class="svc">
+          <span>03 / 10</span><h3>IoT and hardware</h3><p>Phones talking to sensors and boards, with QR onboarding for new devices.</p>
+          <ul><li>MQTT</li><li>ESP32</li><li>Telemetry</li><li>QR</li></ul>
+          <strong>500+ building sensors on CloudMate.</strong>
+        </article>
+        <article class="svc">
+          <span>04 / 10</span><h3>Payments and POS</h3><p>Checkout, wallets and reconciliation, plus the printers and scanners around them.</p>
+          <ul><li>MyFatoorah</li><li>JWT</li><li>Invoices</li><li>Fiscal devices</li></ul>
+          <strong>A year deploying POS systems for retail.</strong>
+        </article>
+        <article class="svc">
+          <span>05 / 10</span><h3>Maps and location</h3><p>Order tracking, vessel tracking and location-aware features.</p>
+          <ul><li>Google Maps</li><li>OpenStreetMap</li><li>AR compass</li></ul>
+          <strong>Vessels on Seawise, riders on Motobox.</strong>
+        </article>
+        <article class="svc">
+          <span>06 / 10</span><h3>Architecture and audits</h3><p>Clean layers that teams can grow, and honest reviews of code they already have.</p>
+          <ul><li>Clean Architecture</li><li>MVVM</li><li>SOLID</li><li>Code review</li></ul>
+          <strong>Technical consultant for Esca Food.</strong>
+        </article>
+        <article class="svc">
+          <span>07 / 10</span><h3>Testing and QA</h3><p>I look for what breaks before your users do.</p>
+          <ul><li>ADB</li><li>OTA</li><li>Bug triage</li></ul>
+          <strong>Three years testing at Xiaomi.</strong>
+        </article>
+        <article class="svc">
+          <span>08 / 10</span><h3>Release and delivery</h3><p>Pipelines, store submissions and remote config so updates ship calmly.</p>
+          <ul><li>CI/CD</li><li>Play Store</li><li>App Store</li></ul>
+          <strong>158K+ readers on Negoom El-Rewayat.</strong>
+        </article>
+        <article class="svc">
+          <span>09 / 10</span><h3>Backend and APIs</h3><p>The services behind the screens: auth, roles, data and integrations.</p>
+          <ul><li>Firebase</li><li>REST</li><li>Laravel</li><li>SQL</li><li>RBAC + MFA</li></ul>
+          <strong>2,000+ users behind PulseHub.</strong>
+        </article>
+        <article class="svc">
+          <span>10 / 10</span><h3>Teaching and mentoring</h3><p>Workshops and courses that end with people publishing real apps.</p>
+          <ul><li>Flutter</li><li>Java</li><li>OOP</li><li>Curriculum</li></ul>
+          <strong>120+ students taught, 10 apps published.</strong>
+        </article>
     </div>
-
-    <!-- Hero Wrapper containing Background Video & UI Layer -->
-    <div class="hero-wrapper">
-        <!-- 1. Background Video Layer -->
-        <video autoplay muted loop playsinline id="bg-video" preload="auto" poster="Gemini_Generated_Image_9kxgpf9kxgpf9kxg.png" src="" preload="none">
-        Your browser does not support the video tag.
-    </video>
-
-    <!-- Overlay Gradient for text readability -->
-    <div class="video-overlay"></div>
-
-    <!-- 3. Content Overlay Layer (UI, Text, Nav) -->
-    <div class="ui-layer">
-
-        <!-- Navigation -->
-        <nav class="navbar" role="navigation" aria-label="Main navigation">
-            <div class="logo-container">
-                <div class="logo-text">
-                    <span class="be">A.Tohamy</span><span class="group">FLUTTER</span>
-                </div>
-                <!-- The Circle Icon next to logo -->
-                <div class="circle-icon"></div>
-            </div>
-
-            <div class="menu-icon" role="button" aria-label="Toggle menu" aria-expanded="false" tabindex="0">
-                <div class="bar long"></div>
-                <div class="bar medium"></div>
-                <div class="bar short"></div>
-            </div>
-        </nav>
-
-        <!-- Main Content (Centered) -->
-        <main class="main-content" role="main">
-            <h1 class="headline">
-                <div class="line" data-i18n="hero_line1">AHMED TOHAMY</div>
-                <div class="line filled" data-i18n="hero_line2">SOFTWARE ENGINEER</div>
-            </h1>
-        </main>
-        
-        <div class="scroll-indicator" aria-hidden="true">
-            <i class="fa-solid fa-chevron-down"></i>
-        </div>
-
-        <!-- Fullscreen Menu Overlay -->
-        <div class="fullscreen-menu" id="mainMenu" role="dialog" aria-label="Main menu" aria-modal="true">
-            <div class="menu-close-btn" id="closeMenuBtn" role="button" aria-label="Close menu" tabindex="0">
-                <i class="fa-solid fa-xmark"></i>
-            </div>
-
-            <div class="menu-content">
-                <!-- Left Column: Tech Services & Info -->
-                <div class="menu-left">
-                    <div class="services-list">
-                        <h3><span class="line-deco"></span> Core Competencies</h3>
-                        <ul role="list">
-                            <li>Enterprise Flutter Apps</li>
-                            <li>Clean Architecture & BLoC</li>
-                            <li>IoT & MQTT Integration</li>
-                            <li>Payments & Security</li>
-                            <li>React & Laravel Support</li>
-                        </ul>
-                    </div>
-
-                    <div class="menu-image-placeholder">
-                        <div class="code-snippet-visual">
-                            <span class="keyword">class</span> <span class="class-name">FlutterArchitect</span> {<br>
-                            &nbsp;&nbsp;<span class="keyword">constructor</span>() {<br>
-                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="this">this</span>.stack = <span class="string">"Flutter + BLoC"</span>;<br>
-                            &nbsp;&nbsp;}<br>
-                            }
-                        </div>
-                    </div>
-
-                    <div class="menu-contact-info">
-                        <p><i class="fa-solid fa-phone"></i> +20 109 348 0689</p>
-                        <p><i class="fa-solid fa-envelope"></i> 1ahmed.tohamy@gmail.com</p>
-                    </div>
-                </div>
-
-                <!-- Right Column: Main Navigation -->
-                <div class="menu-right">
-                    <nav class="main-nav-links" aria-label="Menu navigation">
-                        <a href="#" class="nav-link" aria-label="Home">Home</a>
-                        <a href="#about" class="nav-link" aria-label="About" data-i18n="nav_about">About</a>
-                        <a href="#services" class="nav-link" aria-label="Services" data-i18n="nav_services">Services</a>
-                        <a href="#experience" class="nav-link" aria-label="Experience" data-i18n="nav_experience">Experience</a>
-                        <a href="#portfolio" class="nav-link" aria-label="Portfolio" data-i18n="nav_portfolio">Portfolio</a>
-                        <a href="#education" class="nav-link" aria-label="Education" data-i18n="nav_education">Education</a>
-                        <a href="#contact" class="nav-link" aria-label="Contact" data-i18n="nav_contact">Contact</a>
-                    </nav>
-                </div>
-            </div>
-        </div>
-
-    </div>
-    </div>
-
-    <!-- Infinite Marquee Bar -->
-    <div class="marquee-section" role="banner" aria-label="Services marquee">
-        <div class="marquee-content">
-            <div class="marquee-item">FLUTTER APPS</div>
-            <div class="marquee-item">CLEAN ARCHITECTURE</div>
-            <div class="marquee-item">IOT & MQTT</div>
-            <div class="marquee-item">BLOC / CUBIT</div>
-            <div class="marquee-item">FIREBASE REALTIME</div>
-            <div class="marquee-item">FLUTTER APPS</div>
-            <div class="marquee-item">CLEAN ARCHITECTURE</div>
-            <div class="marquee-item">IOT & MQTT</div>
-            <div class="marquee-item">BLOC / CUBIT</div>
-            <div class="marquee-item">FIREBASE REALTIME</div>
-        </div>
-    </div>
-
-    <!-- ABOUT SECTION -->
-    <section class="about-section" id="about" aria-labelledby="about-heading">
-        <!-- background parallax shape -->
-        <div class="parallax-shape"></div>
-
-        <!-- Code Rain/Floating Background -->
-        <div class="code-background" id="codeBg"></div>
-
-        <div class="about-container">
-            <!-- Left: Image -->
-            <div class="about-image-wrapper">
-                <!-- Rotating Badge -->
-                <div class="rotating-badge">
-                    <div class="badge-center">AT</div>
-                </div>
-                <img src="Gemini_Generated_Image_9kxgpf9kxgpf9kxg.png" alt="Ahmed Tohamy - Senior Flutter Engineer" class="about-img" width="400" height="500" loading="lazy">
-                <!-- Floating Code Elements -->
-                <div class="float-code code-1">if (clean) { ship(); }</div>
-                <div class="float-code code-2">&lt;/&gt;</div>
-                <div class="float-code code-3">return quality;</div>
-            </div>
-
-            <!-- Right: Content -->
-            <div class="about-content">
-                <h2 class="about-title-large" id="about-heading">
-                    <span class="outline-text" data-i18n="about_name">Ahmed Tohamy</span>
-                </h2>
-                <h3 class="about-subtitle" data-i18n="about_subtitle">Senior Flutter Engineer with 4+ years delivering enterprise cross-platform apps across IoT, commerce, and content platforms.</h3>
-
-                <div class="about-services-grid">
-                    <div class="service-item" data-i18n="about_item1">• Specialized in Flutter, Clean Architecture & BLoC/Cubit</div>
-                    <div class="service-item" data-i18n="about_item2">• IoT Telemetry & MQTT integrations for sustainability suites</div>
-                    <div class="service-item" data-i18n="about_item3">• Marketplace & payment platform engineering (Motobox)</div>
-                    <div class="service-item" data-i18n="about_item4">• Arabic-first content apps with RTL & AdMob monetization</div>
-                    <div class="service-item" data-i18n="about_item5">• B.Eng. Computer & Communications – Benha University (GPA 3.01)</div>
-                </div>
-                <!-- CV Download Button -->
-                <a href="resume.pdf" target="_blank" class="cv-btn" data-i18n="download_cv">Download CV</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Core Values Section (Tabs) -->
-    <section class="values-section" aria-labelledby="values-heading" aria-label="Core values">
-        <h2 id="values-heading" class="visually-hidden">Core Values</h2>
-        <div class="values-nav" role="tablist" aria-label="Core values tabs">
-            <button class="value-tab active" data-target="clean-code" role="tab" aria-selected="true" aria-controls="clean-code" id="tab-clean-code" data-i18n="val_clean_title">Clean Architecture</button>
-            <button class="value-tab" data-target="agile" role="tab" aria-selected="false" aria-controls="agile" id="tab-agile" tabindex="-1" data-i18n="val_saas_title">Realtime & IoT</button>
-            <button class="value-tab" data-target="security" role="tab" aria-selected="false" aria-controls="security" id="tab-security" tabindex="-1" data-i18n="val_db_title">Payments & Security</button>
-            <button class="value-tab" data-target="scalability" role="tab" aria-selected="false" aria-controls="scalability" id="tab-scalability" tabindex="-1" data-i18n="val_sec_title">Mentorship</button>
-            <button class="value-tab" data-target="innovation" role="tab" aria-selected="false" aria-controls="innovation" id="tab-innovation" tabindex="-1" data-i18n="val_hybrid_title">Hybrid Engineering</button>
-        </div>
-
-        <div class="values-content">
-            <div class="value-text active" id="clean-code" role="tabpanel" aria-labelledby="tab-clean-code" data-i18n="val_clean_desc">
-                "I follow SOLID principles, feature-driven folder structures, and Clean Architecture in Flutter to build modular, testable apps that survive handoffs and scale from MVP to enterprise."
-            </div>
-            <div class="value-text" id="agile" role="tabpanel" aria-labelledby="tab-agile" hidden data-i18n="val_saas_desc">
-                "Architected live MQTT sensor platforms for sustainability IoT suites, streaming building and street telemetry into Flutter dashboards with realtime alerts and historical analytics."
-            </div>
-            <div class="value-text" id="security" role="tabpanel" aria-labelledby="tab-security" hidden data-i18n="val_db_desc">
-                "Integrated payment SDKs, JWT token rotation, role-based access control, and biometric auth across the Motobox marketplace suite and enterprise project management apps."
-            </div>
-            <div class="value-text" id="scalability" role="tabpanel" aria-labelledby="tab-scalability" hidden data-i18n="val_sec_desc">
-                "Taught 100+ engineers through MCIT's Digital Egypt Cubs program and Resala's Flutter workshops, helping 10+ publish their first apps. Currently advising on senior Flutter hires."
-            </div>
-            <div class="value-text" id="innovation" role="tabpanel" aria-labelledby="tab-innovation" hidden data-i18n="val_hybrid_desc">
-                "Bridging Flutter mobile with React frontends and Laravel backends—partnering with cross-functional teams to keep releases predictable across three Motobox apps and enterprise IoT suites."
-            </div>
-        </div>
-    </section>
-
-    <!-- Tech Stack Section (Infinite Marquee) -->
-    <section class="clients-section" aria-labelledby="stack-heading">
-        <h2 class="clients-title" id="stack-heading"><span data-i18n="stack_core">Core</span> <span class="highlight" data-i18n="stack_tech">Tech Stack</span></h2>
-
-        <div class="marquee-container" role="list" aria-label="Technology stack">
-            <div class="marquee-content">
-                <!-- Set 1 -->
-                <i class="fa-brands fa-flutter" data-tooltip="Flutter App Engineering"></i>
-                <i class="fa-brands fa-laravel" data-tooltip="Laravel Backend & APIs"></i>
-                <i class="fa-brands fa-react" data-tooltip="React Web Frontend"></i>
-                <i class="fa-brands fa-js" data-tooltip="JavaScript / TS"></i>
-                <i class="fa-brands fa-python" data-tooltip="Python Scripting"></i>
-                <i class="fa-solid fa-database" data-tooltip="SQL / NoSQL Databases"></i>
-                <i class="fa-brands fa-android" data-tooltip="Android SDK"></i>
-                <i class="fa-brands fa-apple" data-tooltip="iOS / macOS"></i>
-                <i class="fa-brands fa-docker" data-tooltip="Docker & DevOps"></i>
-                <i class="fa-brands fa-github" data-tooltip="Git & GitHub CI/CD"></i>
-                <i class="fa-brands fa-kotlin" data-tooltip="Kotlin (Android Native)"></i>
-                <span class="marquee-svg-icon" data-tooltip="AOSP (Android Open Source)">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M12 2C8.13 2 5 5.13 5 9c0 2.53 1.32 4.77 3.33 6.05L6 19h2l1.5-2.63C10.28 16.77 11.13 17 12 17s1.72-.23 2.5-.63L16 19h2l-2.33-3.95C17.68 13.77 19 11.53 19 9c0-3.87-3.13-7-7-7zm-3 9c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm6 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zM8.5 5.5L7 4l1-1 1.5 1.5L8.5 5.5zm7 0L16.5 4l-1-1-1.5 1.5L15.5 5.5z"/>
-                    </svg>
-                </span>
-                <!-- Set 2 (Duplicate for smooth loop) -->
-                <i class="fa-brands fa-flutter" data-tooltip="Flutter App Engineering"></i>
-                <i class="fa-brands fa-laravel" data-tooltip="Laravel Backend & APIs"></i>
-                <i class="fa-brands fa-react" data-tooltip="React Web Frontend"></i>
-                <i class="fa-brands fa-js" data-tooltip="JavaScript / TS"></i>
-                <i class="fa-brands fa-python" data-tooltip="Python Scripting"></i>
-                <i class="fa-solid fa-database" data-tooltip="SQL / NoSQL Databases"></i>
-                <i class="fa-brands fa-android" data-tooltip="Android SDK"></i>
-                <i class="fa-brands fa-apple" data-tooltip="iOS / macOS"></i>
-                <i class="fa-brands fa-docker" data-tooltip="Docker & DevOps"></i>
-                <i class="fa-brands fa-github" data-tooltip="Git & GitHub CI/CD"></i>
-                <i class="fa-brands fa-kotlin" data-tooltip="Kotlin (Android Native)"></i>
-                <span class="marquee-svg-icon" data-tooltip="AOSP (Android Open Source)">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M12 2C8.13 2 5 5.13 5 9c0 2.53 1.32 4.77 3.33 6.05L6 19h2l1.5-2.63C10.28 16.77 11.13 17 12 17s1.72-.23 2.5-.63L16 19h2l-2.33-3.95C17.68 13.77 19 11.53 19 9c0-3.87-3.13-7-7-7zm-3 9c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm6 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zM8.5 5.5L7 4l1-1 1.5 1.5L8.5 5.5zm7 0L16.5 4l-1-1-1.5 1.5L15.5 5.5z"/>
-                    </svg>
-                </span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Grid Section -->
-    <section class="services-grid-section" id="services" aria-labelledby="services-heading">
-        <h2 class="section-title" id="services-heading"><span data-i18n="svc_title_my">My</span> <span class="highlight-bg" data-i18n="svc_title_services">Services</span></h2>
-
-        <!-- IDE Wrapper -->
-        <div class="ide-wrapper" role="region" aria-label="Developer IDE Dashboard for Services">
-            <!-- IDE Titlebar -->
-            <div class="ide-titlebar">
-                <div class="ide-dots">
-                    <span class="ide-dot close"></span>
-                    <span class="ide-dot minimize"></span>
-                    <span class="ide-dot maximize"></span>
-                </div>
-                <div class="ide-title-text"><i class="fa-solid fa-code"></i> tohamy_portfolio — services.dart</div>
-                <div class="ide-actions-row">
-                    <!-- Toggle Switch capsule -->
-                    <div class="ide-view-toggle">
-                        <span class="toggle-label active" id="toggleVisual" data-i18n="ide_toggle_visual">Visual View</span>
-                        <button class="toggle-switch" id="ideToggleSwitch" aria-label="Switch between Code and Visual View" role="switch" aria-checked="false">
-                            <span class="toggle-knob"></span>
-                        </button>
-                        <span class="toggle-label" id="toggleCode" data-i18n="ide_toggle_code">Code View</span>
-                    </div>
-                    <div class="ide-actions">
-                        <button class="ide-action-btn" id="ideHotReload" aria-label="Hot Reload" data-tooltip="Hot Reload (Ctrl+Shift+S)">
-                            <i class="fa-solid fa-bolt"></i>
-                        </button>
-                        <button class="ide-action-btn" id="ideRun" aria-label="Run Code" data-tooltip="Run Code">
-                            <i class="fa-solid fa-play"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- IDE Main Work Area -->
-            <div class="ide-main">
-                <!-- Sidebar File Explorer -->
-                <aside class="ide-sidebar" aria-label="File Explorer">
-                    <div class="sidebar-header" data-i18n="ide_file_explorer">WORKSPACE</div>
-                    <ul class="file-list" role="tablist" aria-label="Services Files">
-                        <li class="file-item active" role="tab" aria-selected="true" aria-controls="code-app-eng" id="tab-app-eng" data-service="app-eng" tabindex="0">
-                            <span class="file-icon dart"><i class="fa-brands fa-flutter"></i></span>
-                            <span class="file-name">app_engineering.dart</span>
-                        </li>
-                        <li class="file-item" role="tab" aria-selected="false" aria-controls="code-iot" id="tab-iot" data-service="iot" tabindex="-1">
-                            <span class="file-icon dart"><i class="fa-solid fa-microchip"></i></span>
-                            <span class="file-name">iot_realtime.dart</span>
-                        </li>
-                        <li class="file-item" role="tab" aria-selected="false" aria-controls="code-mkt" id="tab-mkt" data-service="mkt" tabindex="-1">
-                            <span class="file-icon dart"><i class="fa-solid fa-cart-shopping"></i></span>
-                            <span class="file-name">marketplace.dart</span>
-                        </li>
-                        <li class="file-item" role="tab" aria-selected="false" aria-controls="code-firebase" id="tab-firebase" data-service="firebase" tabindex="-1">
-                            <span class="file-icon dart"><i class="fa-solid fa-server"></i></span>
-                            <span class="file-name">backend_bridge.dart</span>
-                        </li>
-                        <li class="file-item" role="tab" aria-selected="false" aria-controls="code-arch" id="tab-arch" data-service="arch" tabindex="-1">
-                            <span class="file-icon dart"><i class="fa-solid fa-code-branch"></i></span>
-                            <span class="file-name">architecture_review.dart</span>
-                        </li>
-                        <li class="file-item" role="tab" aria-selected="false" aria-controls="code-mentor" id="tab-mentor" data-service="mentor" tabindex="-1">
-                            <span class="file-icon dart"><i class="fa-solid fa-chalkboard-user"></i></span>
-                            <span class="file-name">mentorship.dart</span>
-                        </li>
-                    </ul>
-                </aside>
-
-                <!-- Editor Container -->
-                <div class="ide-editor-container">
-                    <!-- Editor Tabs Bar -->
-                    <div class="editor-tabs" role="tablist" aria-label="Open tabs">
-                        <div class="editor-tab active" data-service="app-eng" role="presentation">
-                            <i class="fa-brands fa-flutter"></i> app_engineering.dart
-                        </div>
-                        <div class="editor-tab" data-service="iot" role="presentation">
-                            <i class="fa-solid fa-microchip"></i> iot_realtime.dart
-                        </div>
-                        <div class="editor-tab" data-service="mkt" role="presentation">
-                            <i class="fa-solid fa-cart-shopping"></i> marketplace.dart
-                        </div>
-                        <div class="editor-tab" data-service="firebase" role="presentation">
-                            <i class="fa-solid fa-server"></i> backend_bridge.dart
-                        </div>
-                        <div class="editor-tab" data-service="arch" role="presentation">
-                            <i class="fa-solid fa-code-branch"></i> architecture_review.dart
-                        </div>
-                        <div class="editor-tab" data-service="mentor" role="presentation">
-                            <i class="fa-solid fa-chalkboard-user"></i> mentorship.dart
-                        </div>
-                    </div>
-
-                    <!-- Code Body -->
-                    <div class="editor-body">
-                        <!-- Code blocks (only active is shown) -->
-                        <div class="code-panel active" id="code-app-eng" role="tabpanel" aria-labelledby="tab-app-eng">
-                            <!-- Visual Panel (for clients/recruiters) -->
-                            <div class="panel-visual-view">
-                                <div class="visual-header">
-                                    <div class="visual-icon-glow"><i class="fa-solid fa-mobile-screen"></i></div>
-                                    <h3 data-i18n="svc_app_title">Flutter App Engineering</h3>
-                                </div>
-                                <p class="visual-desc" data-i18n="svc_app_desc">Enterprise cross-platform Flutter apps with Clean Architecture, BLoC/Cubit, and feature-driven folder structures for Android, iOS, Web, and Desktop.</p>
-                                <ul class="feature-bullets">
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_app_bullet1">Android & iOS native performance from a single codebase.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_app_bullet2">Predictable state management using BLoC & Cubit.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_app_bullet3">Structured clean architecture for easy team handoffs.</span></li>
-                                </ul>
-                                <div class="visual-tech-tags">
-                                    <span>Flutter</span>
-                                    <span>Dart</span>
-                                    <span>BLoC / Cubit</span>
-                                    <span>Clean Architecture</span>
-                                </div>
-                            </div>
-                            <!-- Code Panel (for devs) -->
-                            <div class="panel-code-view">
-                                <div class="code-lines">
-                                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
-                                </div>
-                                <pre class="code-content"><code><span class="keyword">import</span> <span class="string">'package:clean_architecture/flutter.dart'</span>;
-<span class="keyword">import</span> <span class="string">'package:bloc/bloc.dart'</span>;
-
-<span class="comment">/// <span data-i18n="svc_app_desc">Enterprise cross-platform Flutter apps with Clean Architecture, BLoC/Cubit, and feature-driven folder structures for Android, iOS, Web, and Desktop.</span></span>
-<span class="keyword">class</span> <span class="class-name">FlutterAppEngineering</span> <span class="keyword">extends</span> <span class="class-name">Service</span> {
-  <span class="keyword">final</span> <span class="type">String</span> title = <span class="string">"<span data-i18n="svc_app_title">Flutter App Engineering</span>"</span>;
-  <span class="keyword">final</span> <span class="type">List</span>&lt;<span class="type">String</span>&gt; stateManagement = [<span class="string">'BLoC'</span>, <span class="string">'Cubit'</span>];
-
-  <span class="type">void</span> execute() {
-    <span class="comment">// Tech Tags: BLoC / Cubit, Clean Arch, Cross-Platform</span>
-    deployTo([<span class="string">'Android'</span>, <span class="string">'iOS'</span>, <span class="string">'Web'</span>, <span class="string">'Desktop'</span>]);
-  }
-}</code></pre>
-                            </div>
-                        </div>
-
-                        <div class="code-panel" id="code-iot" role="tabpanel" aria-labelledby="tab-iot" hidden>
-                            <!-- Visual Panel (for clients/recruiters) -->
-                            <div class="panel-visual-view">
-                                <div class="visual-header">
-                                    <div class="visual-icon-glow"><i class="fa-solid fa-microchip"></i></div>
-                                    <h3 data-i18n="svc_cloud_title">IoT & Realtime Systems</h3>
-                                </div>
-                                <p class="visual-desc" data-i18n="svc_cloud_desc">MQTT broker integrations, WebSocket telemetry streaming, and live Flutter dashboards for sustainability, sensor monitoring, and smart infrastructure.</p>
-                                <ul class="feature-bullets">
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_cloud_bullet1">Realtime data streams with MQTT and WebSockets.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_cloud_bullet2">Interactive live dashboards and sensor telemetry.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_cloud_bullet3">Optimization for low-bandwidth and offline environments.</span></li>
-                                </ul>
-                                <div class="visual-tech-tags">
-                                    <span>MQTT</span>
-                                    <span>WebSockets</span>
-                                    <span>IoT Telemetry</span>
-                                    <span>Live Stream</span>
-                                </div>
-                            </div>
-                            <!-- Code Panel (for devs) -->
-                            <div class="panel-code-view">
-                                <div class="code-lines">
-                                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
-                                </div>
-                                <pre class="code-content"><code><span class="keyword">import</span> <span class="string">'package:iot_telemetry/mqtt.dart'</span>;
-<span class="keyword">import</span> <span class="string">'package:websockets/stream.dart'</span>;
-
-<span class="comment">/// <span data-i18n="svc_cloud_desc">MQTT broker integrations, WebSocket telemetry streaming, and live Flutter dashboards for sustainability, sensor monitoring, and smart infrastructure.</span></span>
-<span class="keyword">class</span> <span class="class-name">IoTRealtimeSystems</span> <span class="keyword">extends</span> <span class="class-name">Service</span> {
-  <span class="keyword">final</span> <span class="type">String</span> title = <span class="string">"<span data-i18n="svc_cloud_title">IoT & Realtime Systems</span>"</span>;
-  
-  <span class="type">Stream</span>&lt;<span class="type">Telemetry</span>&gt; listen() {
-    <span class="comment">// Tech Tags: MQTT, WebSockets, Live Telemetry</span>
-    <span class="keyword">return</span> <span class="class-name">MqttClient</span>.connect().streamData();
-  }
-}</code></pre>
-                            </div>
-                        </div>
-
-                        <div class="code-panel" id="code-mkt" role="tabpanel" aria-labelledby="tab-mkt" hidden>
-                            <!-- Visual Panel (for clients/recruiters) -->
-                            <div class="panel-visual-view">
-                                <div class="visual-header">
-                                    <div class="visual-icon-glow"><i class="fa-solid fa-cart-shopping"></i></div>
-                                    <h3 data-i18n="svc_web_title">Marketplace & Payments</h3>
-                                </div>
-                                <p class="visual-desc" data-i18n="svc_web_desc">End-to-end Flutter marketplace suites with payment SDK integration, secure JWT auth, role-based access, and multi-store management.</p>
-                                <ul class="feature-bullets">
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_web_bullet1">Secure checkout with Apple Pay, Stripe, and global SDKs.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_web_bullet2">Robust user authentication and JWT token security.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_web_bullet3">Multi-vendor storefront management and order routing.</span></li>
-                                </ul>
-                                <div class="visual-tech-tags">
-                                    <span>Stripe</span>
-                                    <span>Apple Pay</span>
-                                    <span>JWT Tokens</span>
-                                    <span>Role Management</span>
-                                </div>
-                            </div>
-                            <!-- Code Panel (for devs) -->
-                            <div class="panel-code-view">
-                                <div class="code-lines">
-                                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
-                                </div>
-                                <pre class="code-content"><code><span class="keyword">import</span> <span class="string">'package:marketplace/payments.dart'</span>;
-<span class="keyword">import</span> <span class="string">'package:security/jwt.dart'</span>;
-
-<span class="comment">/// <span data-i18n="svc_web_desc">End-to-end Flutter marketplace suites with payment SDK integration, secure JWT auth, role-based access, and multi-store management.</span></span>
-<span class="keyword">class</span> <span class="class-name">MarketplacePayments</span> <span class="keyword">extends</span> <span class="class-name">Service</span> {
-  <span class="keyword">final</span> <span class="type">String</span> title = <span class="string">"<span data-i18n="svc_web_title">Marketplace & Payments</span>"</span>;
-  
-  <span class="type">Future</span>&lt;<span class="type">Transaction</span>&gt; processCheckout(<span class="type">Cart</span> cart) <span class="keyword">async</span> {
-    <span class="comment">// Tech Tags: Payment SDKs, JWT Security, Role Access</span>
-    <span class="keyword">return</span> <span class="keyword">await</span> <span class="class-name">PaymentGateway</span>.pay(cart.amount);
-  }
-}</code></pre>
-                            </div>
-                        </div>
-
-                        <div class="code-panel" id="code-firebase" role="tabpanel" aria-labelledby="tab-firebase" hidden>
-                            <!-- Visual Panel (for clients/recruiters) -->
-                            <div class="panel-visual-view">
-                                <div class="visual-header">
-                                    <div class="visual-icon-glow"><i class="fa-solid fa-server"></i></div>
-                                    <h3 data-i18n="svc_devops_title">Firebase & Backend Bridge</h3>
-                                </div>
-                                <p class="visual-desc" data-i18n="svc_devops_desc">Firebase Auth, Firestore, Cloud Messaging (FCM), Storage, and remote config wiring. Plus React & Laravel API integration and cross-team collaboration.</p>
-                                <ul class="feature-bullets">
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_devops_bullet1">Firestore database integrations with offline caching.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_devops_bullet2">Instant FCM push notifications to keep users engaged.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_devops_bullet3">Robust bridges to custom Laravel and React backends.</span></li>
-                                </ul>
-                                <div class="visual-tech-tags">
-                                    <span>Firebase</span>
-                                    <span>Firestore</span>
-                                    <span>FCM Notifications</span>
-                                    <span>Laravel REST API</span>
-                                </div>
-                            </div>
-                            <!-- Code Panel (for devs) -->
-                            <div class="panel-code-view">
-                                <div class="code-lines">
-                                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
-                                </div>
-                                <pre class="code-content"><code><span class="keyword">import</span> <span class="string">'package:firebase_core/firebase_core.dart'</span>;
-<span class="keyword">import</span> <span class="string">'package:backend_api/laravel.dart'</span>;
-
-<span class="comment">/// <span data-i18n="svc_devops_desc">Firebase Auth, Firestore, Cloud Messaging (FCM), Storage, and remote config wiring. Plus React & Laravel API integration and cross-team collaboration.</span></span>
-<span class="keyword">class</span> <span class="class-name">BackendBridge</span> <span class="keyword">extends</span> <span class="class-name">Service</span> {
-  <span class="keyword">final</span> <span class="type">String</span> title = <span class="string">"<span data-i18n="svc_devops_title">Firebase & Backend Bridge</span>"</span>;
-  
-  <span class="type">void</span> syncData() {
-    <span class="comment">// Tech Tags: FCM / Push, Laravel APIs, React Bridge</span>
-    <span class="class-name">FirebaseMessaging</span>.onNotificationReceived();
-  }
-}</code></pre>
-                            </div>
-                        </div>
-
-                        <div class="code-panel" id="code-arch" role="tabpanel" aria-labelledby="tab-arch" hidden>
-                            <!-- Visual Panel (for clients/recruiters) -->
-                            <div class="panel-visual-view">
-                                <div class="visual-header">
-                                    <div class="visual-icon-glow"><i class="fa-solid fa-code-branch"></i></div>
-                                    <h3 data-i18n="svc_sec_title">Architecture Reviews</h3>
-                                </div>
-                                <p class="visual-desc" data-i18n="svc_sec_desc">Auditing brittle Flutter codebases and replacing legacy patterns with modular BLoC/Cubit systems, DI frameworks, and scalable package structures.</p>
-                                <ul class="feature-bullets">
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_sec_bullet1">Identifying performance bottlenecks and code refactoring.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_sec_bullet2">Splitting monolithic codebases into reusable packages.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_sec_bullet3">Implementing dependency injection for clean testing.</span></li>
-                                </ul>
-                                <div class="visual-tech-tags">
-                                    <span>Code Audit</span>
-                                    <span>Refactoring</span>
-                                    <span>Dependency Injection</span>
-                                    <span>Modularization</span>
-                                </div>
-                            </div>
-                            <!-- Code Panel (for devs) -->
-                            <div class="panel-code-view">
-                                <div class="code-lines">
-                                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
-                                </div>
-                                <pre class="code-content"><code><span class="keyword">import</span> <span class="string">'package:linter/code_audit.dart'</span>;
-<span class="keyword">import</span> <span class="string">'package:dependency_injection/di.dart'</span>;
-
-<span class="comment">/// <span data-i18n="svc_sec_desc">Auditing brittle Flutter codebases and replacing legacy patterns with modular BLoC/Cubit systems, DI frameworks, and scalable package structures.</span></span>
-<span class="keyword">class</span> <span class="class-name">ArchitectureReview</span> <span class="keyword">extends</span> <span class="class-name">Service</span> {
-  <span class="keyword">final</span> <span class="type">String</span> title = <span class="string">"<span data-i18n="svc_sec_title">Architecture Reviews</span>"</span>;
-  
-  <span class="type">AuditReport</span> runAudit(<span class="type">Codebase</span> code) {
-    <span class="comment">// Tech Tags: Code Audit, DI Injection, Modularizing</span>
-    <span class="keyword">return</span> <span class="class-name">Linter</span>.analyze(code).fixBrittlePatterns();
-  }
-}</code></pre>
-                            </div>
-                        </div>
-
-                        <div class="code-panel" id="code-mentor" role="tabpanel" aria-labelledby="tab-mentor" hidden>
-                            <!-- Visual Panel (for clients/recruiters) -->
-                            <div class="panel-visual-view">
-                                <div class="visual-header">
-                                    <div class="visual-icon-glow"><i class="fa-solid fa-chalkboard-user"></i></div>
-                                    <h3 data-i18n="svc_ai_title">Mentorship & Training</h3>
-                                </div>
-                                <p class="visual-desc" data-i18n="svc_ai_desc">Flutter workshops, curriculum design, and 1:1 mentorship covering architecture, state management, and production-grade app builds for teams and individuals.</p>
-                                <ul class="feature-bullets">
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_ai_bullet1">Tailored team workshops and developer bootcamps.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_ai_bullet2">1-on-1 coaching from junior to senior engineer level.</span></li>
-                                    <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="svc_ai_bullet3">Best practice curriculum design and code reviews.</span></li>
-                                </ul>
-                                <div class="visual-tech-tags">
-                                    <span>Flutter Training</span>
-                                    <span>1:1 Coaching</span>
-                                    <span>Code Review Workshops</span>
-                                    <span>Academy Curriculum</span>
-                                </div>
-                            </div>
-                            <!-- Code Panel (for devs) -->
-                            <div class="panel-code-view">
-                                <div class="code-lines">
-                                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
-                                </div>
-                                <pre class="code-content"><code><span class="keyword">import</span> <span class="string">'package:mentorship/workshops.dart'</span>;
-<span class="keyword">import</span> <span class="string">'package:coaching/training.dart'</span>;
-
-<span class="comment">/// <span data-i18n="svc_ai_desc">Flutter workshops, curriculum design, and 1:1 mentorship covering architecture, state management, and production-grade app builds for teams and individuals.</span></span>
-<span class="keyword">class</span> <span class="class-name">MentorshipTraining</span> <span class="keyword">extends</span> <span class="class-name">Service</span> {
-  <span class="keyword">final</span> <span class="type">String</span> title = <span class="string">"<span data-i18n="svc_ai_title">Mentorship & Training</span>"</span>;
-  
-  <span class="type">void</span> conductSession() {
-    <span class="comment">// Tech Tags: Workshops, 1:1 Coaching, Architecture</span>
-    <span class="class-name">Workshops</span>.teachStateManagement();
-  }
-}</code></pre>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Editor Footer Terminal Panel -->
-                    <div class="editor-terminal">
-                        <div class="terminal-tabs">
-                            <span class="t-tab active" data-i18n="ide_terminal">Terminal</span>
-                            <span class="t-tab">Console</span>
-                        </div>
-                        <div class="terminal-content-area">
-                            <div class="terminal-log-line">
-                                <span class="log-dir">guest@ahmedtohamy-flutter:~/services$</span> <span class="log-cmd" id="terminalCmd">flutter run app_engineering.dart</span>
-                            </div>
-                            <div class="terminal-log-output" id="terminalLog">
-                                Loading Flutter App Engineering compiler...
-                                Hot reload ready.
-                                Status: ACTIVE (100% Operational)
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Live Simulator Device Column -->
-                <div class="ide-simulator-panel">
-                    <div class="simulator-header">
-                        <span class="simulator-title" data-i18n="ide_device_preview">Device Preview</span>
-                        <div class="simulator-controls">
-                            <i class="fa-solid fa-rotate-right" id="simulatorRefresh" aria-label="Refresh Preview"></i>
-                            <i class="fa-solid fa-mobile-screen"></i>
-                        </div>
-                    </div>
-                    
-                    <!-- CSS Smartphone Frame -->
-                    <div class="mockup-phone">
-                        <div class="camera"></div>
-                        <div class="screen">
-                            <!-- Live screen viewports (only active is shown) -->
-                            <div class="screen-view active" data-service="app-eng">
-                                <div class="app-bar">
-                                    <span class="app-title">TohamyApps</span>
-                                    <i class="fa-solid fa-bell"></i>
-                                </div>
-                                <div class="screen-content">
-                                    <div class="mock-widget glow-cyan">
-                                        <div class="widget-header">
-                                            <span class="w-label">Active Modules</span>
-                                            <span class="w-val">4</span>
-                                        </div>
-                                        <div class="mini-bar-chart">
-                                            <div class="bar" style="height: 40%"></div>
-                                            <div class="bar" style="height: 70%"></div>
-                                            <div class="bar" style="height: 90%"></div>
-                                            <div class="bar" style="height: 60%"></div>
-                                        </div>
-                                    </div>
-                                    <div class="mock-widget">
-                                        <span class="widget-title">Clean Architecture</span>
-                                        <div class="module-status">
-                                            <span class="status-dot green"></span>
-                                            <span class="status-text">BLoC / Cubit Flowing</span>
-                                        </div>
-                                    </div>
-                                    <div class="mock-list-item">
-                                        <i class="fa-solid fa-check green"></i>
-                                        <span>Android & iOS Builds</span>
-                                    </div>
-                                    <div class="mock-list-item">
-                                        <i class="fa-solid fa-check green"></i>
-                                        <span>Web & Desktop Builds</span>
-                                    </div>
-                                    <button class="mock-action-btn app-eng-trigger">Trigger Action</button>
-                                </div>
-                            </div>
-
-                            <div class="screen-view" data-service="iot">
-                                <div class="app-bar">
-                                    <span class="app-title">IoT Telemetry</span>
-                                    <span class="status-badge live">LIVE</span>
-                                </div>
-                                <div class="screen-content">
-                                    <div class="telemetry-gauge">
-                                        <svg viewBox="0 0 100 100" class="gauge-svg">
-                                            <circle cx="50" cy="50" r="40" class="gauge-bg"></circle>
-                                            <circle cx="50" cy="50" r="40" class="gauge-progress animate-gauge"></circle>
-                                        </svg>
-                                        <div class="gauge-val" id="telemetryValue">45.2</div>
-                                        <div class="gauge-unit">MQTT/s</div>
-                                    </div>
-                                    <div class="mock-widget">
-                                        <span class="widget-title">System Metrics</span>
-                                        <div class="metric-row">
-                                            <span>Active Brokers</span>
-                                            <span class="metric-val">3</span>
-                                        </div>
-                                        <div class="metric-row">
-                                            <span>WebSockets</span>
-                                            <span class="metric-val green-text">Connected</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="screen-view" data-service="mkt">
-                                <div class="app-bar">
-                                    <span class="app-title">Motobox Store</span>
-                                    <i class="fa-solid fa-cart-shopping"></i>
-                                </div>
-                                <div class="screen-content">
-                                    <div class="mock-product-card">
-                                        <div class="product-thumb">
-                                            <i class="fa-solid fa-motorcycle"></i>
-                                        </div>
-                                        <div class="product-info">
-                                            <span class="p-title">Electric Scooter X</span>
-                                            <span class="p-price">$1,299.00</span>
-                                        </div>
-                                    </div>
-                                    <div class="payment-method">
-                                        <span class="w-label">Select Payment</span>
-                                        <div class="cards-row">
-                                            <span class="mini-card active"><i class="fa-brands fa-cc-visa"></i></span>
-                                            <span class="mini-card"><i class="fa-brands fa-cc-mastercard"></i></span>
-                                            <span class="mini-card"><i class="fa-solid fa-wallet"></i></span>
-                                        </div>
-                                    </div>
-                                    <button class="mock-action-btn pay-trigger" id="mockPayBtn">Pay Securely</button>
-                                </div>
-                            </div>
-
-                            <div class="screen-view" data-service="firebase">
-                                <div class="app-bar">
-                                    <span class="app-title">Firebase Console</span>
-                                    <i class="fa-solid fa-server"></i>
-                                </div>
-                                <div class="screen-content">
-                                    <div class="sync-status">
-                                        <div class="cloud-icon"><i class="fa-solid fa-cloud-arrow-up animate-float"></i></div>
-                                        <span class="sync-text">Realtime Sync Active</span>
-                                    </div>
-                                    <div class="notification-preview">
-                                        <div class="notif-header">
-                                            <span class="n-title"><i class="fa-solid fa-bell yellow-text"></i> FCM Push</span>
-                                            <span class="n-time">just now</span>
-                                        </div>
-                                        <p class="n-body">Laravel API bridge synchronized with Firestore</p>
-                                    </div>
-                                    <div class="mock-widget">
-                                        <div class="metric-row">
-                                            <span>Auth Users</span>
-                                            <span class="metric-val">12.4k</span>
-                                        </div>
-                                        <div class="metric-row">
-                                            <span>FCM Deliveries</span>
-                                            <span class="metric-val">99.8%</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="screen-view" data-service="arch">
-                                <div class="app-bar">
-                                    <span class="app-title">Code Analyzer</span>
-                                    <i class="fa-solid fa-shield-halved"></i>
-                                </div>
-                                <div class="screen-content">
-                                    <div class="analysis-score glow-green">
-                                        <div class="score-num">98%</div>
-                                        <div class="score-lbl">Clean Code</div>
-                                    </div>
-                                    <ul class="check-list">
-                                        <li><i class="fa-solid fa-circle-check green"></i> Cubit/BLoC validation</li>
-                                        <li><i class="fa-solid fa-circle-check green"></i> DI Container Setup</li>
-                                        <li><i class="fa-solid fa-circle-check green"></i> Zero Brittle Patterns</li>
-                                    </ul>
-                                    <button class="mock-action-btn arch-trigger">Run Full Scan</button>
-                                </div>
-                            </div>
-
-                            <div class="screen-view" data-service="mentor">
-                                <div class="app-bar">
-                                    <span class="app-title">Resala Academy</span>
-                                    <i class="fa-solid fa-user-graduate"></i>
-                                </div>
-                                <div class="screen-content">
-                                    <div class="classroom-card">
-                                        <span class="c-tag">NEXT WORKSHOP</span>
-                                        <span class="c-title">State Management deep-dive</span>
-                                        <span class="c-time">10:00 AM — Cairo Time</span>
-                                    </div>
-                                    <div class="student-chat">
-                                        <div class="chat-bubble left">
-                                            <span>Ahmed, how do I structure Cubit files?</span>
-                                        </div>
-                                        <div class="chat-bubble right">
-                                            <span>Group them feature-wise with Clean Arch!</span>
-                                        </div>
-                                    </div>
-                                    <button class="mock-action-btn register-trigger">Enroll in Course</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Contact redirection details link -->
-            <div class="ide-footer-cta">
-                <a href="#contact" class="more-details">
-                    <span data-i18n="more_details">More Details</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- System Logic Flow Section -->
-    <section class="system-flow-section">
-        <div class="flow-container">
-            <div class="logic-header">
-                <code>&lt;Flutter_Architecture /&gt;</code>
-            </div>
-            
-            <div class="flow-nodes-wrapper">
-                <!-- Node 1: Client -->
-                <div class="flow-node" id="node-user">
-                    <div class="node-meta">NODE_01 // CLIENT</div>
-                    <div class="node-icon-wrapper"><i class="fa-solid fa-user"></i></div>
-                    <span class="node-name">User Action</span>
-                    <div class="node-status"><span class="status-indicator"></span> READY</div>
-                </div>
-
-                <!-- Line 1 -->
-                <div class="flow-line">
-                    <div class="packet white-dot pkt1"></div>
-                    <div class="packet white-dot pkt2"></div>
-                    <div class="packet white-dot pkt3"></div>
-                </div>
-
-                <!-- Node 2: BLoC -->
-                <div class="flow-node" id="node-bloc">
-                    <div class="node-meta">NODE_02 // STATE</div>
-                    <div class="node-icon-wrapper"><i class="fa-solid fa-layer-group"></i></div>
-                    <span class="node-name">BLoC / Cubit</span>
-                    <div class="node-status"><span class="status-indicator animate-pulse-green"></span> STREAMING</div>
-                </div>
-
-                <!-- Line 2 -->
-                <div class="flow-line">
-                    <div class="packet green-dot pkt1"></div>
-                    <div class="packet green-dot pkt2"></div>
-                    <div class="packet green-dot pkt3"></div>
-                </div>
-
-                <!-- Node 3: Core (Highlighted) -->
-                <div class="flow-node core-node" id="node-core">
-                    <div class="node-meta">NODE_03 // CORE</div>
-                    <div class="node-icon-wrapper"><i class="fa-solid fa-microchip animate-spin-slow"></i></div>
-                    <span class="node-name">Clean Arch Core</span>
-                    <div class="node-status"><span class="status-indicator animate-pulse-cyan"></span> ACTIVE</div>
-                </div>
-
-                <!-- Line 3 -->
-                <div class="flow-line">
-                    <div class="packet blue-dot pkt1"></div>
-                    <div class="packet blue-dot pkt2"></div>
-                    <div class="packet blue-dot pkt3"></div>
-                </div>
-
-                <!-- Node 4: DB/API -->
-                <div class="flow-node" id="node-api">
-                    <div class="node-meta">NODE_04 // GATEWAY</div>
-                    <div class="node-icon-wrapper"><i class="fa-solid fa-database"></i></div>
-                    <span class="node-name">API / Firebase</span>
-                    <div class="node-status"><span class="status-indicator"></span> ONLINE</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- EXPERIENCE SECTION -->
-    <section class="experience-section" id="experience" aria-labelledby="experience-heading">
-        <h2 class="section-title" id="experience-heading"><span data-i18n="exp_title">Professional</span> <span class="highlight-bg" data-i18n="exp_highlight">Journey</span></h2>
-        <p class="section-desc" data-i18n="exp_desc">Leading squads through complex launches, quietly.</p>
-        
-        <div class="timeline">
-            <!-- Job 1 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date" data-i18n="exp_role1_date">Sep 2025 – Present</div>
-                <div class="timeline-content glass-card">
-                    <h3 data-i18n="exp_role1_title">Senior Flutter Developer</h3>
-                    <h4 class="company" data-i18n="exp_role1_comp">The Art Click · United Kingdom</h4>
-                    <p class="location" data-i18n="exp_role1_loc">Mohandessin, Cairo (Full time – On-site)</p>
-                    <ul class="bullets">
-                        <li data-i18n="exp_role1_bullet1">Own end-to-end delivery of customer and merchant Flutter apps from discovery through release and observability.</li>
-                        <li data-i18n="exp_role1_bullet2">Designed modular Clean Architecture with feature packages and BLoC/Cubit for scalable, testable code.</li>
-                        <li data-i18n="exp_role1_bullet3">Integrated payments (SDK/REST), secure auth (JWT with rotation), and role-based feature flags via remote config.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Job 7 (Esca Food) -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date" data-i18n="exp_role7_date">Jan 2025 – Feb 2026</div>
-                <div class="timeline-content glass-card">
-                    <h3 data-i18n="exp_role7_title">Technical Consultant</h3>
-                    <h4 class="company" data-i18n="exp_role7_comp">Esca Food · Turkey</h4>
-                    <p class="location" data-i18n="exp_role7_loc">Turkey (Part time – Remote)</p>
-                    <ul class="bullets">
-                        <li data-i18n="exp_role7_bullet1">Supervised and managed the technical implementation of software systems contracted with external software agencies.</li>
-                        <li data-i18n="exp_role7_bullet2">Acted as the owner's representative, providing technical oversight, code audits, and architectural alignment.</li>
-                        <li data-i18n="exp_role7_bullet3">Ensured delivery quality, verified system design, and streamlined communication between the business owner and the development agency.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Job 2 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date" data-i18n="exp_role2_date">Nov 2024 – Sep 2025</div>
-                <div class="timeline-content glass-card">
-                    <h3 data-i18n="exp_role2_title">Senior Flutter Developer</h3>
-                    <h4 class="company" data-i18n="exp_role2_comp">Digital Innovation Centre (DIC)</h4>
-                    <p class="location" data-i18n="exp_role2_loc">UK / CZ (Full time – Remote)</p>
-                    <ul class="bullets">
-                        <li data-i18n="exp_role2_bullet1">Led enterprise Flutter apps for sustainability and digitalization programs across EMEA.</li>
-                        <li data-i18n="exp_role2_bullet2">Architected cross-platform systems marrying IoT sensors, analytics, and cloud infrastructure.</li>
-                        <li data-i18n="exp_role2_bullet3">Partnered with international research teams to move experiments into production.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Job 3 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date" data-i18n="exp_role3_date">Jul 2024 – Jan 2025</div>
-                <div class="timeline-content glass-card">
-                    <h3 data-i18n="exp_role3_title">Flutter Developer</h3>
-                    <h4 class="company" data-i18n="exp_role3_comp">Extend IT Solutions</h4>
-                    <p class="location" data-i18n="exp_role3_loc">Aleppo, Syria (Full time – Remote)</p>
-                    <ul class="bullets">
-                        <li data-i18n="exp_role3_bullet1">Built restaurant management suites with Flutter, Dio, and BLoC plus secure REST APIs.</li>
-                        <li data-i18n="exp_role3_bullet2">Implemented real-time sync and authentication across mobile platforms.</li>
-                        <li data-i18n="exp_role3_bullet3">Optimized rendering and state performance, reducing render times by 40%.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Job 4 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date" data-i18n="exp_role4_date">Dec 2023 – Oct 2024</div>
-                <div class="timeline-content glass-card">
-                    <h3 data-i18n="exp_role4_title">Programming Instructor</h3>
-                    <h4 class="company" data-i18n="exp_role4_comp">MCIT · Digital Egypt Cubs Initiative</h4>
-                    <p class="location" data-i18n="exp_role4_loc">Nasr City, Cairo (Part time – On-site)</p>
-                    <ul class="bullets">
-                        <li data-i18n="exp_role4_bullet1">Taught 100+ participants programming fundamentals, algorithms, and data structures.</li>
-                        <li data-i18n="exp_role4_bullet2">Developed curricula spanning OOP, mobile fundamentals, and project-based learning.</li>
-                        <li data-i18n="exp_role4_bullet3">Mentored student teams, achieving ~85% project completion with positive feedback.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Job 5 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date" data-i18n="exp_role5_date">May 2022 – Aug 2023</div>
-                <div class="timeline-content glass-card">
-                    <h3 data-i18n="exp_role5_title">Software Engineer</h3>
-                    <h4 class="company" data-i18n="exp_role5_comp">Smart Code – Administrative Solutions</h4>
-                    <p class="location" data-i18n="exp_role5_loc">Shoubra, Cairo (Full time – On-site)</p>
-                    <ul class="bullets">
-                        <li data-i18n="exp_role5_bullet1">Improved enterprise apps using .NET, C#, SQL while reducing system latency by 35%.</li>
-                        <li data-i18n="exp_role5_bullet2">Introduced automated testing, boosting coverage by 40% and lowering bug reports by 25%.</li>
-                        <li data-i18n="exp_role5_bullet3">Delivered features that increased user satisfaction by ~30%.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Job 6 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date" data-i18n="exp_role6_date">May 2019 – Apr 2022</div>
-                <div class="timeline-content glass-card">
-                    <h3 data-i18n="exp_role6_title">Manual QA Tester (MIUI/HyperOS)</h3>
-                    <h4 class="company" data-i18n="exp_role6_comp">Xiaomi Egypt</h4>
-                    <p class="location" data-i18n="exp_role6_loc">Downtown, Cairo (Full time – On-site)</p>
-                    <ul class="bullets">
-                        <li data-i18n="exp_role6_bullet1">Executed QA cycles for MIUI/HyperOS OTA builds across devices, validating installs, rollbacks, and system flows.</li>
-                        <li data-i18n="exp_role6_bullet2">Captured and triaged defects with adb logcat + bugreports, coordinating with firmware teams for fixes.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Achievements / Stats Section -->
-    <section class="stats-section" aria-labelledby="stats-heading">
-        <h2 class="stats-title" id="stats-heading"><span data-i18n="stats_title">Professional</span> <span class="highlight-underline" data-i18n="stats_highlight">Milestones</span></h2>
-
-        <div class="stats-grid" role="list" aria-label="Professional statistics">
-            <div class="stat-card" role="listitem">
-                <div class="stat-number" data-target="4" data-suffix="">+0</div>
-                <p class="stat-label" data-i18n="stat_commits">Years Shipping</p>
-            </div>
-            <div class="stat-card" role="listitem">
-                <div class="stat-number" data-target="15" data-suffix="">+0</div>
-                <p class="stat-label" data-i18n="stat_uptime">Apps Launched</p>
-            </div>
-            <div class="stat-card" role="listitem">
-                <div class="stat-number" data-target="150" data-suffix="K">+0</div>
-                <p class="stat-label" data-i18n="stat_experience">App Downloads</p>
-            </div>
-            <div class="stat-card" role="listitem">
-                <div class="stat-number" data-target="100" data-suffix="">+0</div>
-                <p class="stat-label" data-i18n="stat_projects">Engineers Mentored</p>
-            </div>
-            <div class="stat-card" role="listitem">
-                <div class="stat-number" data-target="10" data-suffix="">+0</div>
-                <p class="stat-label" data-i18n="stat_enterprise">Published by Mentees</p>
-            </div>
-        </div>
-
-        <div class="github-contributions github-contributions-container" aria-label="GitHub Contributions Graph">
-            <h3 class="stats-subtitle github-contributions-title">
-                <i class="fa-brands fa-github"></i> <span data-i18n="github_contrib">GitHub Pipeline Analysis</span>
-            </h3>
-            <div class="github-graph-wrapper github-contributions-wrapper">
-                <img src="https://ghchart.rshah.org/00e5ff/ahmedtohamy1" class="github-contributions-image" alt="Ahmed Tohamy GitHub Contributions" onerror="this.style.display='none'">
-            </div>
-            <p class="github-contributions-footer">&lt; automated commit activity sync /&gt;</p>
-        </div>
-    </section>
-
-    <!-- Portfolio Section (Browser Window Style) -->
-    <section class="portfolio-section" id="portfolio" aria-labelledby="portfolio-heading">
-        <!-- Animated Background -->
-        <div class="portfolio-bg-code" aria-hidden="true">
-            <span class="tech-floater tf-1">Flutter</span>
-            <span class="tech-floater tf-2">Dart</span>
-            <span class="tech-floater tf-3">BLoC</span>
-            <span class="tech-floater tf-4">Firebase</span>
-            <span class="tech-floater tf-5">MQTT</span>
-            <span class="tech-floater tf-6">Dio</span>
-            <span class="tech-floater tf-7">get_it</span>
-            <span class="tech-floater tf-8">Clean Arch</span>
-            <span class="tech-floater tf-9">Android</span>
-            <span class="tech-floater tf-10">iOS</span>
-            <span class="tech-floater tf-11">React</span>
-            <span class="tech-floater tf-12">Laravel</span>
-            <span class="tech-floater tf-13">REST</span>
-            <span class="tech-floater tf-14">WebSocket</span>
-            <span class="tech-floater tf-15">FCM</span>
-            <span class="tech-floater tf-16">AdMob</span>
-            <span class="tech-floater tf-17">JWT</span>
-            <span class="tech-floater tf-18">JSON</span>
-            <span class="tech-floater tf-19">SQLite</span>
-            <span class="tech-floater tf-20">Cubit</span>
-            <span class="tech-floater tf-21">Provider</span>
-            <span class="tech-floater tf-22">go_router</span>
-            <span class="tech-floater tf-23">Kotlin</span>
-            <span class="tech-floater tf-24">IoT</span>
-            <span class="tech-floater tf-25">Agile</span>
-            <span class="tech-floater tf-26">Git</span>
-            <span class="tech-floater tf-27">PWA</span>
-            <span class="tech-floater tf-28">RTL</span>
-            <span class="tech-floater tf-29">PRINCE2</span>
-            <span class="tech-floater tf-30">Scrum</span>
-        </div>
-
-        <h2 class="section-title" id="portfolio-heading"><span data-i18n="port_title">Selected</span> <span class="highlight-bg" data-i18n="port_highlight">Projects</span></h2>
-
-        <div class="portfolio-grid" role="list" aria-label="Portfolio projects">
-            <!-- Project 1: Motobox Store Manager -->
-            <div class="browser-window" role="listitem" aria-label="Motobox Store Manager project" data-project="motobox-manager" data-project-link="https://app.motoboxapp.com/public/api">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">Motobox Store Manager</span>
-                        <span class="tech-stack">Flutter + Firebase + Cubit</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="motobox-manager/motobox-manager-1.png" class="project-img" alt="Motobox Store Manager" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2: Motobox Customer -->
-            <div class="browser-window" role="listitem" aria-label="Motobox Customer project" data-project="motobox-cust" data-project-link="https://play.google.com/store/apps/details?id=com.motoboxapp.customer">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">Motobox Customer</span>
-                        <span class="tech-stack">Flutter + BLoC + Wallet</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="motobox-cust/motobox-cust-1.png" class="project-img" alt="Motobox Customer" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3: Motobox Delivery -->
-            <div class="browser-window" role="listitem" aria-label="Motobox Delivery project" data-project="motobox-dlvry" data-project-link="https://github.com/ahmedtohamy1">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">Motobox Delivery</span>
-                        <span class="tech-stack">Flutter + Sockets + FCM</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="motobox-dlvry/motobox-dlvry-1.png" class="project-img" alt="Motobox Delivery" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4: Negoom El-Rewayat -->
-            <div class="browser-window" role="listitem" aria-label="Negoom El-Rewayat project" data-project="negoom" data-project-link="https://play.google.com/store/apps/details?id=com.fahem.poem">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">Negoom El-Rewayat</span>
-                        <span class="tech-stack">Flutter + AdMob + Firebase</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="negoom/negoom-1.png" class="project-img" alt="Negoom El-Rewayat" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5: Qurani -->
-            <div class="browser-window" role="listitem" aria-label="Qurani project" data-project="qurani" data-project-link="https://play.google.com/store/apps/details?id=com.quraniapp">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">Qurani</span>
-                        <span class="tech-stack">Flutter + Audio + PWA</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="qurani/qurani-1.png" class="project-img" alt="Qurani" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 6: Sleep Manager OSS -->
-            <div class="browser-window" role="listitem" aria-label="Sleep Manager OSS project" data-project="sleep-manager" data-project-link="https://github.com/ahmedtohamy1/sleep_manager">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">Sleep Manager OSS</span>
-                        <span class="tech-stack">Flutter + BLoC + open-source</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="placeholder.svg" class="project-img" alt="Sleep Manager OSS" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 7: CloudMate Sensor Platform -->
-            <div class="browser-window" role="listitem" aria-label="CloudMate Sensor Platform project" data-project="cloudmate" data-project-link="https://github.com/ahmedtohamy1">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">CloudMate Sensor Platform</span>
-                        <span class="tech-stack">Flutter + IoT + MQTT</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="cloudmate/cloudmate-1.png" class="project-img" alt="CloudMate Sensor Platform" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 8: ProjectsHub -->
-            <div class="browser-window" role="listitem" aria-label="ProjectsHub project" data-project="projectshub" data-project-link="https://github.com/ahmedtohamy1">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">ProjectsHub</span>
-                        <span class="tech-stack">Flutter + PRINCE2 + BLoC</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="projectshub/projectshub-1.png" class="project-img" alt="ProjectsHub" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 9: Delta University Tables -->
-            <div class="browser-window" role="listitem" aria-label="Delta University Tables project" data-project="delta-tables" data-project-link="https://deltastaff.org/">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">Delta University Tables</span>
-                        <span class="tech-stack">Flutter Web + PWA + Admin</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="delta-tables/delta-tables-1.png" class="project-img" alt="Delta University Tables" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 10: IGotPlans -->
-            <div class="browser-window" role="listitem" aria-label="IGotPlans project" data-project="igotplans" data-project-link="https://apps.apple.com/us/app/igotplans-ksa/id6467752440">
-                <div class="browser-header">
-                    <div class="dots">
-                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                    </div>
-                    <div class="header-info">
-                        <span class="project-name">IGotPlans</span>
-                        <span class="tech-stack">Flutter + Feature Flags + App Store</span>
-                    </div>
-                </div>
-                <div class="project-container">
-                    <img src="placeholder.svg" class="project-img" alt="IGotPlans" loading="lazy" width="600" height="400">
-                    <div class="overlay">
-                        <button class="try-btn open-modal-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="more_details">More Details</span></button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- EDUCATION & VOLUNTEERING SECTION -->
-    <section class="education-section" id="education" aria-labelledby="education-heading">
-        <div class="edu-container">
-            <!-- Left Column: Education -->
-            <div class="edu-col">
-                <h2 class="section-title" id="education-heading"><span data-i18n="edu_title">Academic</span> <span class="highlight-bg" data-i18n="edu_highlight">Credentials</span></h2>
-                <p class="section-desc" data-i18n="edu_subtitle">Degrees, trajectories, and continuous traineeships.</p>
-                
-                <div class="edu-list">
-                    <!-- Item 1 -->
-                    <div class="edu-card glass-card">
-                        <div class="edu-date" data-i18n="edu_item1_date">Sep 2020 – Jun 2025</div>
-                        <h3 data-i18n="edu_item1_cred">B.Eng. Computer & Communications</h3>
-                        <h4 class="inst" data-i18n="edu_item1_inst">Benha University – Shoubra Faculty of Engineering</h4>
-                        <p class="loc" data-i18n="edu_item1_loc">Shoubra, Cairo</p>
-                        <ul class="bullets">
-                            <li data-i18n="edu_item1_bullet1">CGPA 3.01</li>
-                            <li data-i18n="edu_item1_bullet2">Graduation project: Flutter + ESP32 mobile-IoT system (Excellent rating).</li>
-                        </ul>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="edu-card glass-card">
-                        <div class="edu-date" data-i18n="edu_item2_date">May 2024 – Oct 2024</div>
-                        <h3 data-i18n="edu_item2_cred">Mobile Apps Development Trainee</h3>
-                        <h4 class="inst" data-i18n="edu_item2_inst">Digital Egypt Pioneers Initiative (DEPI)</h4>
-                        <p class="loc" data-i18n="edu_item2_loc">Nasr City, Cairo</p>
-                        <ul class="bullets">
-                            <li data-i18n="edu_item2_bullet1">Built Kotlin, Java, and Flutter apps focused on performance.</li>
-                            <li data-i18n="edu_item2_bullet2">Implemented BLoC-based state flows for resilient UI.</li>
-                        </ul>
-                    </div>
-
-                    <!-- Item 3 -->
-                    <div class="edu-card glass-card">
-                        <div class="edu-date" data-i18n="edu_item3_date">Feb 2023 – May 2023</div>
-                        <h3 data-i18n="edu_item3_cred">React and Laravel Full Stack Development</h3>
-                        <h4 class="inst" data-i18n="edu_item3_inst">ITI Internship</h4>
-                        <p class="loc" data-i18n="edu_item3_loc">Benha</p>
-                        <ul class="bullets">
-                            <li data-i18n="edu_item3_bullet1">Built full-stack modules with React frontends and Laravel 10 APIs, wiring JWT auth.</li>
-                            <li data-i18n="edu_item3_bullet2">Hands-on training in REST design, Eloquent ORM, and deployment pipelines.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right Column: Volunteering -->
-            <div class="vol-col">
-                <h2 class="section-title"><span data-i18n="vol_section_title">Volunteering & Community</span></h2>
-                <div class="vol-list">
-                    <!-- Item 1 -->
-                    <div class="vol-card glass-card">
-                        <div class="vol-date" data-i18n="vol_org1_date">Jan 2024</div>
-                        <h3 data-i18n="vol_org1_role">Flutter Development Instructor</h3>
-                        <h4 class="org" data-i18n="vol_org1">Resala Charity Organization</h4>
-                        <p class="loc" data-i18n="vol_org1_loc">Dokki Branch, Cairo</p>
-                        <ul class="bullets">
-                            <li data-i18n="vol_org1_bullet1">Delivered weekly advanced Flutter workshops for 30+ participants covering architecture and REST.</li>
-                            <li data-i18n="vol_org1_bullet2">Authored curriculum and hands-on exercises for production-grade app builds.</li>
-                            <li data-i18n="vol_org1_bullet3">Mentored 15+ learners, enabling 10 published apps.</li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <!-- A nice decorative code graphic for Volunteering/Community column -->
-                <div class="vol-deco-snippet glass-card">
-                    <div class="code-snippet-visual" style="font-size: 0.85rem; line-height: 1.6;">
-                        <span class="keyword">void</span> <span class="class-name">shareKnowledge</span>() {<br>
-                        &nbsp;&nbsp;community.teach(<span class="string">"Flutter"</span>);<br>
-                        &nbsp;&nbsp;mentees.growCount += <span class="this">15</span>;<br>
-                        &nbsp;&nbsp;<span class="keyword">log</span>(<span class="string">"10 apps published!"</span>);<br>
-                        }
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
-        <div class="noise-overlay" aria-hidden="true"></div>
-
-        <div class="contact-container">
-            <!-- Left: Info -->
-            <div class="contact-left">
-                <h2 class="contact-title" id="contact-heading"><span data-i18n="contact_get">Get in</span> <span class="highlight-text" data-i18n="contact_touch">touch</span></h2>
-                <h3 class="contact-subtitle" data-i18n="contact_subtitle">To architect your next Flutter release</h3>
-                <p class="contact-desc" data-i18n="contact_desc">
-                    Ready to start your project or discuss an architecture review? Contact me directly through any of these channels. I respond within one business day.
-                </p>
-
-                <!-- Direct Contact Buttons -->
-                <div class="contact-buttons">
-                    <a href="https://wa.me/201093480689" target="_blank" class="contact-btn whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i>
-                        <span>WhatsApp</span>
-                    </a>
-                    <a href="tel:+201093480689" class="contact-btn phone">
-                        <i class="fa-solid fa-phone"></i>
-                        <span>Call Now</span>
-                    </a>
-                    <a href="mailto:1ahmed.tohamy@gmail.com" class="contact-btn email">
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>Send Email</span>
-                    </a>
-                </div>
-
-                <!-- Contact Info Cards -->
-                <div class="contact-info-cards">
-                    <div class="info-card">
-                        <i class="fa-solid fa-phone-volume"></i>
-                        <div>
-                            <h4 data-i18n="footer_phone">Phone</h4>
-                            <p>+20 109 348 0689</p>
-                        </div>
-                    </div>
-                    <div class="info-card">
-                        <i class="fa-solid fa-envelope"></i>
-                        <div>
-                            <h4 data-i18n="footer_email">Email</h4>
-                            <p>1ahmed.tohamy@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="info-card">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <div>
-                            <h4 data-i18n="footer_addr">Location</h4>
-                            <p>Cairo, Egypt</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right: Services List -->
-            <div class="contact-right">
-                <h3 class="services-title" data-i18n="contact_available_for">Available For</h3>
-                <ul class="services-checklist">
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item1">Enterprise Flutter App Development</span></li>
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item2">Clean Architecture & BLoC Consulting</span></li>
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item3">IoT & MQTT Dashboard Systems</span></li>
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item4">Payments & Marketplace Engineering</span></li>
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item5">Flutter Architecture Reviews</span></li>
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item6">Mentorship & Team Training</span></li>
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item7">React & Laravel Bridge Support</span></li>
-                    <li><i class="fa-solid fa-check"></i> <span data-i18n="contact_item8">Senior Flutter Hire Advising</span></li>
-                </ul>
-
-                <div class="cta-box">
-                    <p data-i18n="contact_cta_text">Open to upper mid/senior Flutter roles, architecture reviews, and selective freelance launches.</p>
-                    <a href="https://wa.me/201093480689" target="_blank" class="start-project-btn" data-i18n="contact_cta_btn">
-                        Start Your Project <i class="fa-solid fa-rocket"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="main-footer" role="contentinfo">
-
-
-        <div class="footer-center-logo">
-            <div class="big-logo">
-                <span class="be">A.Tohamy</span><span class="group">FLUTTER</span>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <p><span data-i18n="footer_copy">All Rights Reserved. Developed and Designed by Ahmed Tohamy</span></p>
-        </div>
-    </footer>
-
-    <!-- Fixed Sidebars -->
-    <div class="side-social-bar" role="navigation" aria-label="Social media links">
-        <a href="javascript:void(0)" class="social-icon theme-toggle" id="themeSwitch" aria-label="Toggle Theme"><i class="fa-solid fa-moon"></i></a>
-        <a href="javascript:void(0)" class="social-icon lang-toggle" id="langSwitch" aria-label="Switch language">AR</a>
-        <a href="https://github.com/ahmedtohamy1" target="_blank" class="social-icon" aria-label="GitHub" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
-        <a href="https://linkedin.com/in/1ahmedtohamy" target="_blank" class="social-icon" aria-label="LinkedIn" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://bio.ahmedtohamy.is-a.dev" target="_blank" class="social-icon" aria-label="Bio Link" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i></a>
-        <a href="mailto:1ahmed.tohamy@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-        <a href="https://wa.me/201093480689" target="_blank" class="social-icon" aria-label="WhatsApp" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
-    </div>
-
-    <div class="scroll-to-top" id="scrollTopBtn" role="button" aria-label="Scroll to top" tabindex="0">
-        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Scroll to top
-    </div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-ring" aria-hidden="true"></div>
-
-    <!-- Floating WhatsApp Button -->
-    <div class="cta-container">
-        <a href="https://wa.me/201093480689" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp" rel="noopener noreferrer">
-            <span data-i18n="cta_whatsapp">WhatsApp Me</span> <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-        </a>
-    </div>
-
-    <!-- Floating Terminal Button -->
-    <button id="easterEggTrigger" class="floating-terminal-btn" aria-label="Open Terminal">
-        <i class="fa-solid fa-terminal"></i>
-    </button>
-
-    <!-- Project Details Modal -->
-    <div id="projectModal" class="project-modal" aria-hidden="true">
-        <div class="modal-overlay" id="modalOverlay"></div>
-        <div class="modal-content">
-            <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-            <div class="modal-header">
-                <h3 id="modalTitle">Project Title</h3>
-                <div class="modal-tech-stack" id="modalTechStack">
-                    <!-- Tech tags injected here -->
-                </div>
-            </div>
-            <div class="modal-body">
-                <div class="modal-section">
-                    <h4><i class="fa-solid fa-bullseye modal-icon"></i> <span data-i18n="modal_challenge">The Challenge</span></h4>
-                    <p id="modalChallenge"></p>
-                </div>
-                <div class="modal-section">
-                    <h4><i class="fa-solid fa-code-branch modal-icon"></i> <span data-i18n="modal_solution">Architecture & Solution</span></h4>
-                    <p id="modalSolution"></p>
-                </div>
-                <div class="modal-section" id="modalGallerySection">
-                    <h4><i class="fa-solid fa-images modal-icon"></i> <span>Gallery / Screenshots</span></h4>
-                    <div class="modal-gallery" id="modalGallery">
-                        <!-- Dynamic project screenshots go here -->
-                    </div>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <a href="#" id="modalLiveLink" target="_blank" class="try-btn">
-                    <span data-i18n="modal_visit">Visit Live Site</span> <i class="fa-solid fa-external-link-alt"></i>
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Terminal Easter Egg Modal -->
-    <div id="terminalModal" class="terminal-modal">
-        <div class="terminal-overlay" id="terminalOverlay"></div>
-        <div class="terminal-window">
-            <div class="terminal-header">
-                <div class="terminal-buttons">
-                    <span class="t-btn close-btn" id="terminalCloseBtn"></span>
-                    <span class="t-btn min-btn"></span>
-                    <span class="t-btn max-btn"></span>
-                </div>
-                <div class="terminal-title">guest@ahmedtohamy-flutter:~</div>
-            </div>
-            <div class="terminal-body" id="terminalBody">
-                <div class="terminal-output" id="terminalOutput">
-                    <p>Welcome to Ahmed Tohamy Flutter Shell v4.0.0</p>
-                    <p>Type 'help' to see available commands.</p>
-                </div>
-                <div class="terminal-input-line">
-                    <span class="prompt">guest@ahmedtohamy-flutter:~$</span>
-                    <input type="text" id="terminalInput" class="terminal-input" autocomplete="off" spellcheck="false">
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script src="translations.js?v=1.6"></script>
-    <script src="script.js?v=1.6"></script>
-    <script src="terminal.js"></script>
+    <nav class="index" aria-label="Services"><button type="button">Mobile apps</button><button type="button">Real-time systems</button><button type="button">IoT and hardware</button><button type="button">Payments and POS</button><button type="button">Maps and location</button><button type="button">Architecture and audits</button><button type="button">Testing and QA</button><button type="button">Release and delivery</button><button type="button">Backend and APIs</button><button type="button">Teaching and mentoring</button></nav>
+  </div>
+</section>
+
+<section class="journey" id="journey" data-theme="black">
+  <div class="pin">
+    <div class="journey-head"><span>Journey, in seven chapters</span><span class="journey-count">01 / 07</span></div>
+    <ol class="chapters">
+      <li class="on"><canvas class="lq" data-icon="qa" width="384" height="384" aria-hidden="true"></canvas><small>01 / MAY 2019 — APR 2022</small><h3>BREAKING <em>things</em></h3><p>Manual QA at Xiaomi Egypt. MIUI and HyperOS OTA releases, rollback cycles, ADB logs, hotfixes with firmware teams.</p></li>
+      <li><canvas class="lq" data-icon="printer" width="384" height="384" aria-hidden="true"></canvas><small>02 / MAY 2022 — AUG 2023</small><h3>IN THE <em>field</em></h3><p>Support and deployment at Smart Code: POS systems, networks, printers, fiscal devices and the people using them. Plus ITI full-stack .NET training.</p></li>
+      <li><canvas class="lq" data-icon="grad" width="384" height="384" aria-hidden="true"></canvas><small>03 / DEC 2023 — OCT 2024</small><h3>PASSING IT <em>on</em></h3><p>Programming instructor with MCIT. 120+ students in OOP, algorithms and mobile, with about 85% completion.</p></li>
+      <li><canvas class="lq" data-icon="bell" width="384" height="384" aria-hidden="true"></canvas><small>04 / JUL 2024 — JAN 2025</small><h3>REAL <em>time</em></h3><p>Flutter developer at Extend IT. Restaurant management apps with Dio, BLoC and WebSockets, tuned to load faster.</p></li>
+      <li><canvas class="lq" data-icon="ship" width="384" height="384" aria-hidden="true"></canvas><small>05 / NOV 2024 — JAN 2026</small><h3>SENSORS <em>&amp; seas</em></h3><p>Senior Flutter developer at DIC (UK/CZ). Sustainability and IoT apps with international research teams.</p></li>
+      <li><canvas class="lq" data-icon="clipboard" width="384" height="384" aria-hidden="true"></canvas><small>06 / JAN 2025 — FEB 2026</small><h3>SECOND <em>opinion</em></h3><p>Technical consultant for Esca Food: architecture reviews, code audits and delivery oversight across external teams.</p></li>
+      <li><canvas class="lq" data-icon="rocket" width="384" height="384" aria-hidden="true"></canvas><small>07 / SEP 2025 — NOW</small><h3>SHIPPING <em>today</em></h3><p>Senior Flutter developer at The Art Click (UK/KSA). Customer and merchant apps, payments, token rotation, push, CI/CD.</p></li>
+    </ol>
+    <nav class="timeline" aria-label="Chapters"><i></i>
+      <button type="button" class="on"><b>2019</b><span>QA</span></button>
+      <button type="button"><b>2022</b><span>Field</span></button>
+      <button type="button"><b>2023</b><span>Teaching</span></button>
+      <button type="button"><b>2024</b><span>Real time</span></button>
+      <button type="button"><b>2024</b><span>Sensors</span></button>
+      <button type="button"><b>2025</b><span>Consulting</span></button>
+      <button type="button"><b>2026</b><span>Today</span></button>
+    </nav>
+  </div>
+</section>
+
+<section class="work" id="work" data-theme="black">
+  <header class="work-head">
+    <h2>Projects</h2>
+    <p>Every project is an album. Open one for its story and screens.</p>
+  </header>
+  <div class="ph"></div>
+</section>
+
+<section class="record" data-theme="black">
+  <div class="pin">
+    <canvas id="climb" aria-hidden="true"></canvas>
+    <header><h2>Track record</h2><span>Scroll to climb</span></header>
+  </div>
+  <ul>
+    <li data-model="chip" data-color="#8b6cff"><h3>15+ kernel fixes</h3><p>AOSP contributions<br>Xiaomi Mi 10T</p><span>2022</span></li>
+    <li data-model="book" data-color="#ff5a4a"><h3>158K+ readers</h3><p>Reach across MENA<br>Negoom El-Rewayat</p><span>2023</span></li>
+    <li data-model="cap" data-color="#ffbd38"><h3>120+ students</h3><p>Programming instructor<br>MCIT</p><span>2024</span></li>
+    <li data-model="shield" data-color="#4b6bff"><h3>2,000+ users</h3><p>Concurrent, with RBAC and MFA<br>PulseHub</p><span>2025</span></li>
+    <li data-model="antenna" data-color="#23c983"><h3>500+ sensors</h3><p>Live building telemetry<br>CloudMate</p><span>2025</span></li>
+  </ul>
+</section>
+
+<section class="story" data-theme="paper">
+  <div class="hang">
+    <canvas id="badge" role="img" aria-label="Ahmed Tohamy’s photo on a 3D ID badge. Drag to swing it, tap to flip it."></canvas>
+    <span>Grab it. Tap to flip.</span>
+  </div>
+  <div class="story-body">
+      <h2>Tester first. Engineer by degree. Flutter by choice.</h2>
+      <dl>
+        <div><dt>Degree</dt><dd>B.Eng. in Computer and Communications, Shoubra Faculty of Engineering.</dd></div>
+        <div><dt>Graduation project</dt><dd>Flutter wired to an ESP32. Rated Excellent.</dd></div>
+        <div><dt>How I work</dt><dd>I test like a former tester and support like someone who has stood next to the cashier when the printer died.</dd></div>
+        <div><dt>Off the clock</dt><dd>Weekly Flutter workshops at Resala: 30+ people, 10 apps published.</dd></div>
+      </dl>
+      <a class="start" href="./resume.pdf">Download CV <i>→</i></a>
+  </div>
+</section>
+
+<section class="team" data-theme="black">
+  <div class="pin">
+    <canvas id="team" aria-hidden="true"></canvas>
+    <header>
+      <h2>Hire one. Get the team.</h2>
+      <p>Design, mobile, backend, web and launch: five jobs, and one person to call.</p>
+    </header>
+    <ul class="roles">
+      <li data-role="design" data-color="#ff6a4d"><b>Design</b><span>screens and flows</span></li>
+      <li data-role="mobile" data-color="#4b6bff"><b>Mobile</b><span>iOS and Android</span></li>
+      <li data-role="backend" data-color="#23c983"><b>Backend</b><span>APIs and data</span></li>
+      <li data-role="web" data-color="#c46bff"><b>Web</b><span>sites and dashboards</span></li>
+      <li data-role="launch" data-color="#ff9a26"><b>Launch</b><span>stores and servers</span></li>
+    </ul>
+    <p class="tally" aria-hidden="true">People on your project: <b>5</b></p>
+    <div class="done"><p>All of them are me.</p><a href="#contact" class="start">Start your project <i>→</i></a></div>
+  </div>
+</section>
+
+<footer class="contact" id="contact" data-theme="black">
+  <canvas class="liquid" aria-hidden="true"></canvas>
+  <div class="cta">
+    <h2>Let’s build the app<br>your users keep</h2>
+    <a class="start" href="https://wa.me/201093480689">Start a project <i>→</i></a>
+  </div>
+  <div class="cols">
+    <div><span>Menu</span><a href="#work">Work</a><a href="#journey">Journey</a><a href="#about">About</a><a href="./resume.pdf">Résumé</a></div>
+    <div><span>Follow</span><a href="https://linkedin.com/in/1ahmedtohamy">LinkedIn</a><a href="https://github.com/ahmedtohamy1">GitHub</a><a href="https://ahmedtohamy.is-a.dev">Website</a></div>
+    <div><span>Contact</span><a href="mailto:1ahmed.tohamy@gmail.com">1ahmed.tohamy@gmail.com</a><a href="tel:+201093480689">+20 109 348 0689</a><b><span id="footTime">--:--</span> Cairo</b></div>
+  </div>
+  <div class="chrome-word" aria-hidden="true">AHMED TOHAMY</div>
+  <p class="copy">© 2026 Ahmed Tohamy</p>
+</footer>
+</main>
+
+<script src="app.js?v=14"></script>
+<script type="module" src="blow.js?v=28"></script>
+<script src="icons.js"></script>
+<script src="sig.js?v=28"></script>
+<script src="liquid.js?v=14"></script>
+<script type="module" src="phone.js?v=19"></script>
+<script type="module" src="badge.js?v=10"></script>
+<script type="module" src="morph.js?v=15"></script>
+<script type="module" src="gallery.js?v=7"></script>
+<script type="module" src="climb.js?v=10"></script>
+<script type="module" src="team.js?v=2"></script>
 </body>
 </html>
